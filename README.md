@@ -1,7 +1,6 @@
 # Scam Graph — Infrastructure & Entity Intelligence (Parts A + B + C + D)
 
 **Live Demo:** https://scamgraph-e6wu.onrender.com  
-*(Hosted on Render Free tier — if asleep after 15 minutes of inactivity, the first load may take ~20–30 seconds to wake up.)*
 
 An offline, zero-dependency Python 3.8+ (standard library only) investigation platform that unravels scam infrastructure from a single seed indicator, unmasks coordinated campaigns while ignoring decoys, generates one-click PDF/JSON police & CERT-In case files, and verifies business claims via **Business Kundli**.
 
