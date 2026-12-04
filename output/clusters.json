@@ -1,0 +1,802 @@
+{
+ "clusters": [
+  {
+   "id": "CL-01",
+   "theme": "fake e-challan",
+   "brands": [
+    "Parivahan e-Challan"
+   ],
+   "records": 24,
+   "domains": 20,
+   "active_window": [
+    "2026-10-05",
+    "2026-11-04"
+   ],
+   "avg_domain_life_days": 4.2,
+   "new_domains_per_week": 4.7,
+   "top_fingerprints": [
+    {
+     "kind": "kit",
+     "value": "kit:b80e25a2d84b2d8d",
+     "seen_in": 14,
+     "note": ""
+    },
+    {
+     "kind": "cert",
+     "value": "cert:0b8ece5fae0a412eecb7c459",
+     "seen_in": 10,
+     "note": ""
+    },
+    {
+     "kind": "tracker",
+     "value": "UA-13194279-1",
+     "seen_in": 9,
+     "note": ""
+    },
+    {
+     "kind": "tracker",
+     "value": "UA-96400690-1",
+     "seen_in": 9,
+     "note": ""
+    },
+    {
+     "kind": "cert",
+     "value": "cert:8ec0f0b2ff031dd4f1c9577c",
+     "seen_in": 8,
+     "note": ""
+    },
+    {
+     "kind": "telegram",
+     "value": "tg:@challanpay_228",
+     "seen_in": 6,
+     "note": ""
+    }
+   ],
+   "upi": [
+    "collect.7920@exampleupi",
+    "collect.8303@testbank",
+    "fine.5872@demopay",
+    "pay.215@testbank"
+   ],
+   "phones": [
+    "+91 90000 19086",
+    "+91 90000 64664",
+    "+91 90000 90934"
+   ],
+   "telegram": [
+    "tg:@challanpay_228",
+    "tg:@challanpay_462"
+   ],
+   "link_confidence_mean": 0.96
+  },
+  {
+   "id": "CL-02",
+   "theme": "bank KYC update",
+   "brands": [
+    "Unity Small Finance Bank"
+   ],
+   "records": 24,
+   "domains": 20,
+   "active_window": [
+    "2026-10-09",
+    "2026-11-08"
+   ],
+   "avg_domain_life_days": 4.1,
+   "new_domains_per_week": 4.7,
+   "top_fingerprints": [
+    {
+     "kind": "kit",
+     "value": "kit:7012aafbf2f5bafc",
+     "seen_in": 15,
+     "note": "also used outside this cluster - not used as link"
+    },
+    {
+     "kind": "tracker",
+     "value": "UA-33957077-1",
+     "seen_in": 7,
+     "note": ""
+    },
+    {
+     "kind": "telegram",
+     "value": "tg:@unitybank_kyc_586",
+     "seen_in": 7,
+     "note": ""
+    },
+    {
+     "kind": "upi",
+     "value": "desk.8488@demopay",
+     "seen_in": 6,
+     "note": ""
+    },
+    {
+     "kind": "upi",
+     "value": "help.8756@demopay",
+     "seen_in": 6,
+     "note": ""
+    },
+    {
+     "kind": "tracker",
+     "value": "UA-32279269-1",
+     "seen_in": 6,
+     "note": ""
+    }
+   ],
+   "upi": [
+    "desk.8488@demopay",
+    "help.7468@testbank",
+    "help.8409@exampleupi",
+    "help.8756@demopay"
+   ],
+   "phones": [
+    "+91 90000 35868",
+    "+91 90000 56847",
+    "+91 90000 99777"
+   ],
+   "telegram": [
+    "tg:@unitybank_kyc_586",
+    "tg:@verify_kyc_838"
+   ],
+   "link_confidence_mean": 0.95
+  },
+  {
+   "id": "CL-03",
+   "theme": "courier redelivery fee",
+   "brands": [
+    "Bharat Courier Express"
+   ],
+   "records": 24,
+   "domains": 20,
+   "active_window": [
+    "2026-10-12",
+    "2026-11-12"
+   ],
+   "avg_domain_life_days": 4.5,
+   "new_domains_per_week": 4.5,
+   "top_fingerprints": [
+    {
+     "kind": "kit",
+     "value": "kit:fa32b595e462d822",
+     "seen_in": 17,
+     "note": ""
+    },
+    {
+     "kind": "cert",
+     "value": "cert:2d6fc625093ce397ca6ce681",
+     "seen_in": 9,
+     "note": ""
+    },
+    {
+     "kind": "tracker",
+     "value": "UA-71255771-1",
+     "seen_in": 7,
+     "note": ""
+    },
+    {
+     "kind": "tracker",
+     "value": "UA-58463662-1",
+     "seen_in": 7,
+     "note": ""
+    },
+    {
+     "kind": "cert",
+     "value": "cert:67cf5ae8361fdb14e370b007",
+     "seen_in": 6,
+     "note": ""
+    },
+    {
+     "kind": "upi",
+     "value": "pay.5430@testbank",
+     "seen_in": 5,
+     "note": ""
+    }
+   ],
+   "upi": [
+    "collect.2405@exampleupi",
+    "fine.7643@testbank",
+    "pay.2684@testbank",
+    "pay.5430@testbank"
+   ],
+   "phones": [
+    "+91 90000 29924",
+    "+91 90000 57688",
+    "+91 90000 71387"
+   ],
+   "telegram": [
+    "tg:@parcelhold_219",
+    "tg:@track_parcel_656"
+   ],
+   "link_confidence_mean": 0.95
+  },
+  {
+   "id": "CL-04",
+   "theme": "task / part-time job",
+   "brands": [
+    "ProfitTasks Online"
+   ],
+   "records": 24,
+   "domains": 20,
+   "active_window": [
+    "2026-10-15",
+    "2026-11-14"
+   ],
+   "avg_domain_life_days": 4.3,
+   "new_domains_per_week": 4.7,
+   "top_fingerprints": [
+    {
+     "kind": "kit",
+     "value": "kit:6159881f5cc94e0e",
+     "seen_in": 16,
+     "note": ""
+    },
+    {
+     "kind": "cert",
+     "value": "cert:00c4ec15ad7b98c23232925d",
+     "seen_in": 8,
+     "note": ""
+    },
+    {
+     "kind": "telegram",
+     "value": "tg:@ratingjob_527",
+     "seen_in": 8,
+     "note": ""
+    },
+    {
+     "kind": "cert",
+     "value": "cert:decd6e406efb152e0e9960b7",
+     "seen_in": 8,
+     "note": ""
+    },
+    {
+     "kind": "telegram",
+     "value": "tg:@taskearn_328",
+     "seen_in": 7,
+     "note": ""
+    },
+    {
+     "kind": "tracker",
+     "value": "UA-10228430-1",
+     "seen_in": 7,
+     "note": ""
+    }
+   ],
+   "upi": [
+    "fine.8048@exampleupi",
+    "help.2548@testbank",
+    "help.5942@testbank",
+    "help.6179@testbank"
+   ],
+   "phones": [
+    "+91 90000 13482",
+    "+91 90000 54380",
+    "+91 90000 60727"
+   ],
+   "telegram": [
+    "tg:@ratingjob_527",
+    "tg:@taskearn_328"
+   ],
+   "link_confidence_mean": 0.95
+  },
+  {
+   "id": "CL-05",
+   "theme": "instant loan app",
+   "brands": [
+    "QuickPaisa Loans"
+   ],
+   "records": 24,
+   "domains": 20,
+   "active_window": [
+    "2026-10-17",
+    "2026-11-19"
+   ],
+   "avg_domain_life_days": 4.6,
+   "new_domains_per_week": 4.2,
+   "top_fingerprints": [
+    {
+     "kind": "kit",
+     "value": "kit:7012aafbf2f5bafc",
+     "seen_in": 15,
+     "note": "also used outside this cluster - not used as link"
+    },
+    {
+     "kind": "cert",
+     "value": "cert:558d5f0ba3bfed6afb3363b8",
+     "seen_in": 8,
+     "note": ""
+    },
+    {
+     "kind": "tracker",
+     "value": "UA-25358836-1",
+     "seen_in": 7,
+     "note": ""
+    },
+    {
+     "kind": "upi",
+     "value": "collect.9929@exampleupi",
+     "seen_in": 7,
+     "note": ""
+    },
+    {
+     "kind": "cert",
+     "value": "cert:3d2de7a377a6df7ee0cc8132",
+     "seen_in": 6,
+     "note": ""
+    },
+    {
+     "kind": "tracker",
+     "value": "UA-52514007-1",
+     "seen_in": 6,
+     "note": ""
+    }
+   ],
+   "upi": [
+    "collect.1265@demopay",
+    "collect.9929@exampleupi",
+    "help.7087@demopay",
+    "pay.4412@demopay"
+   ],
+   "phones": [
+    "+91 90000 17606",
+    "+91 90000 22975",
+    "+91 90000 31349"
+   ],
+   "telegram": [
+    "tg:@paisaloan_714",
+    "tg:@quickpaisa_846"
+   ],
+   "link_confidence_mean": 0.95
+  },
+  {
+   "id": "CL-06",
+   "theme": "stock-tips group",
+   "brands": [
+    "Meridian Securities Ltd"
+   ],
+   "records": 24,
+   "domains": 20,
+   "active_window": [
+    "2026-10-21",
+    "2026-11-22"
+   ],
+   "avg_domain_life_days": 4.4,
+   "new_domains_per_week": 4.4,
+   "top_fingerprints": [
+    {
+     "kind": "kit",
+     "value": "kit:e5b78691f25b7369",
+     "seen_in": 11,
+     "note": ""
+    },
+    {
+     "kind": "cert",
+     "value": "cert:8b920ef0728d9fc855e3e238",
+     "seen_in": 9,
+     "note": ""
+    },
+    {
+     "kind": "tracker",
+     "value": "UA-98066103-1",
+     "seen_in": 9,
+     "note": ""
+    },
+    {
+     "kind": "tracker",
+     "value": "UA-63223127-1",
+     "seen_in": 8,
+     "note": ""
+    },
+    {
+     "kind": "upi",
+     "value": "help.4489@demopay",
+     "seen_in": 7,
+     "note": ""
+    },
+    {
+     "kind": "upi",
+     "value": "pay.100@exampleupi",
+     "seen_in": 7,
+     "note": ""
+    }
+   ],
+   "upi": [
+    "help.4489@demopay",
+    "help.6204@exampleupi",
+    "pay.100@exampleupi",
+    "pay.6043@testbank"
+   ],
+   "phones": [
+    "+91 90000 38939",
+    "+91 90000 68725",
+    "+91 90000 89433"
+   ],
+   "telegram": [
+    "tg:@ipo_allot_277",
+    "tg:@meridianinvest_987"
+   ],
+   "link_confidence_mean": 0.95
+  }
+ ],
+ "assign": {
+  "domain:challanpay-now557.example": "CL-01",
+  "ip:203.0.113.250": null,
+  "cert:cert:0b8ece5fae0a412eecb7c459": "CL-01",
+  "tracker:UA-13194279-1": "CL-01",
+  "upi:collect.8303@testbank": "CL-01",
+  "domain:vahanfine-help599.example": "CL-01",
+  "ip:192.0.2.210": "CL-01",
+  "telegram:tg:@challanpay_462": "CL-01",
+  "domain:rto-dues-app520.example": "CL-01",
+  "ip:192.0.2.9": "CL-01",
+  "upi:pay.215@testbank": "CL-01",
+  "phone:+91 90000 64664": "CL-01",
+  "domain:rto-dues-pay263.example": "CL-01",
+  "tracker:GTM-COMMON99": null,
+  "domain:trafficfine-app653.example": "CL-01",
+  "ip:203.0.113.5": "CL-01",
+  "kit:kit:b80e25a2d84b2d8d": "CL-01",
+  "domain:rto-dues-now325.example": "CL-01",
+  "ip:192.0.2.250": null,
+  "telegram:tg:@challanpay_228": "CL-01",
+  "domain:challanpay-gov371.example": "CL-01",
+  "domain:echallan-gov911.example": "CL-01",
+  "phone:+91 90000 90934": "CL-01",
+  "domain:echallan-app627.example": "CL-01",
+  "domain:trafficfine-help469.example": "CL-01",
+  "domain:echallan-help229.example": "CL-01",
+  "cert:cert:8ec0f0b2ff031dd4f1c9577c": "CL-01",
+  "tracker:UA-96400690-1": "CL-01",
+  "domain:challanpay-gov138.example": "CL-01",
+  "ip:192.0.2.85": "CL-01",
+  "upi:collect.7920@exampleupi": "CL-01",
+  "domain:rto-dues-gov805.example": "CL-01",
+  "ip:198.51.100.113": "CL-01",
+  "upi:fine.5872@demopay": "CL-01",
+  "domain:vahanfine-now191.example": "CL-01",
+  "domain:trafficfine-in498.example": "CL-01",
+  "domain:vahanfine-pay402.example": "CL-01",
+  "domain:vahanfine-now342.example": "CL-01",
+  "domain:trafficfine-app905.example": "CL-01",
+  "domain:rto-dues-now797.example": "CL-01",
+  "ip:198.51.100.250": null,
+  "domain:rto-dues-app229.example": "CL-01",
+  "phone:+91 90000 19086": "CL-01",
+  "domain:kyc-update-help419.example": "CL-02",
+  "cert:cert:f1e297b3e36e8b9944364d5e": "CL-02",
+  "tracker:UA-33957077-1": "CL-02",
+  "kit:kit:7012aafbf2f5bafc": null,
+  "upi:desk.8488@demopay": "CL-02",
+  "telegram:tg:@unitybank_kyc_586": "CL-02",
+  "domain:verify-kyc-pay287.example": "CL-02",
+  "ip:192.0.2.209": "CL-02",
+  "domain:kyc-update-app144.example": "CL-02",
+  "ip:203.0.113.76": "CL-02",
+  "upi:help.8409@exampleupi": "CL-02",
+  "domain:kycsafe-gov953.example": "CL-02",
+  "domain:netbank-secure-now654.example": "CL-02",
+  "domain:netbank-secure-pay446.example": "CL-02",
+  "phone:+91 90000 56847": "CL-02",
+  "domain:kyc-update-now54.example": "CL-02",
+  "ip:203.0.113.43": "CL-02",
+  "phone:+91 90000 99777": "CL-02",
+  "domain:kycsafe-pay125.example": "CL-02",
+  "domain:netbank-secure-help122.example": "CL-02",
+  "telegram:tg:@verify_kyc_838": "CL-02",
+  "domain:unitybank-kyc-help483.example": "CL-02",
+  "ip:192.0.2.103": "CL-02",
+  "domain:kyc-update-gov120.example": "CL-02",
+  "upi:help.8756@demopay": "CL-02",
+  "upi:help.7468@testbank": "CL-02",
+  "domain:kyc-update-now540.example": "CL-02",
+  "domain:verify-kyc-app825.example": "CL-02",
+  "cert:cert:c672dd580e93507b82331726": "CL-02",
+  "tracker:UA-32279269-1": "CL-02",
+  "domain:unitybank-kyc-gov467.example": "CL-02",
+  "domain:unitybank-kyc-in401.example": "CL-02",
+  "domain:kycsafe-help482.example": "CL-02",
+  "phone:+91 90000 35868": "CL-02",
+  "domain:kyc-update-gov598.example": "CL-02",
+  "domain:verify-kyc-help40.example": "CL-02",
+  "ip:192.0.2.181": "CL-02",
+  "domain:unitybank-kyc-gov839.example": "CL-02",
+  "domain:netbank-secure-pay362.example": "CL-02",
+  "domain:parcelhold-help543.example": "CL-03",
+  "cert:cert:2d6fc625093ce397ca6ce681": "CL-03",
+  "tracker:UA-71255771-1": "CL-03",
+  "kit:kit:fa32b595e462d822": "CL-03",
+  "upi:collect.2405@exampleupi": "CL-03",
+  "phone:+91 90000 29924": "CL-03",
+  "domain:courier-fee-help477.example": "CL-03",
+  "ip:198.51.100.95": "CL-03",
+  "upi:pay.5430@testbank": "CL-03",
+  "domain:dispatchfee-app410.example": "CL-03",
+  "ip:192.0.2.22": "CL-03",
+  "domain:track-parcel-now161.example": "CL-03",
+  "telegram:tg:@track_parcel_656": "CL-03",
+  "phone:+91 90000 57688": "CL-03",
+  "domain:track-parcel-help620.example": "CL-03",
+  "ip:203.0.113.239": "CL-03",
+  "domain:courier-fee-help213.example": "CL-03",
+  "domain:track-parcel-now282.example": "CL-03",
+  "ip:203.0.113.161": "CL-03",
+  "domain:dispatchfee-help199.example": "CL-03",
+  "domain:courier-fee-app617.example": "CL-03",
+  "domain:parcelhold-pay695.example": "CL-03",
+  "phone:+91 90000 71387": "CL-03",
+  "domain:dispatchfee-app440.example": "CL-03",
+  "domain:track-parcel-pay355.example": "CL-03",
+  "cert:cert:67cf5ae8361fdb14e370b007": "CL-03",
+  "tracker:UA-58463662-1": "CL-03",
+  "upi:fine.7643@testbank": "CL-03",
+  "telegram:tg:@parcelhold_219": "CL-03",
+  "domain:bce-redeliver-now668.example": "CL-03",
+  "domain:courier-fee-in776.example": "CL-03",
+  "upi:pay.2684@testbank": "CL-03",
+  "domain:courier-fee-app57.example": "CL-03",
+  "domain:dispatchfee-app396.example": "CL-03",
+  "domain:bce-redeliver-in670.example": "CL-03",
+  "domain:track-parcel-gov207.example": "CL-03",
+  "domain:bce-redeliver-in939.example": "CL-03",
+  "ip:203.0.113.145": "CL-03",
+  "domain:courier-fee-help806.example": "CL-03",
+  "domain:likeandearn-help348.example": "CL-04",
+  "ip:198.51.100.138": "CL-04",
+  "cert:cert:00c4ec15ad7b98c23232925d": "CL-04",
+  "upi:fine.8048@exampleupi": "CL-04",
+  "telegram:tg:@ratingjob_527": "CL-04",
+  "phone:+91 90000 60727": "CL-04",
+  "domain:dailytask-gov546.example": "CL-04",
+  "ip:203.0.113.233": "CL-04",
+  "kit:kit:6159881f5cc94e0e": "CL-04",
+  "domain:ratingjob-pay555.example": "CL-04",
+  "upi:help.5942@testbank": "CL-04",
+  "domain:ratingjob-app22.example": "CL-04",
+  "ip:203.0.113.110": "CL-04",
+  "tracker:UA-64825213-1": "CL-04",
+  "domain:workfromhome-app15.example": "CL-04",
+  "ip:192.0.2.186": "CL-04",
+  "domain:likeandearn-now272.example": "CL-04",
+  "domain:ratingjob-app803.example": "CL-04",
+  "telegram:tg:@taskearn_328": "CL-04",
+  "phone:+91 90000 54380": "CL-04",
+  "domain:workfromhome-now627.example": "CL-04",
+  "domain:likeandearn-help332.example": "CL-04",
+  "domain:ratingjob-help356.example": "CL-04",
+  "domain:dailytask-now498.example": "CL-04",
+  "ip:192.0.2.78": "CL-04",
+  "domain:dailytask-gov569.example": "CL-04",
+  "cert:cert:decd6e406efb152e0e9960b7": "CL-04",
+  "upi:help.6179@testbank": "CL-04",
+  "domain:likeandearn-help620.example": "CL-04",
+  "ip:203.0.113.210": "CL-04",
+  "tracker:UA-10228430-1": "CL-04",
+  "upi:help.2548@testbank": "CL-04",
+  "phone:+91 90000 13482": "CL-04",
+  "domain:workfromhome-gov690.example": "CL-04",
+  "domain:taskearn-now252.example": "CL-04",
+  "domain:likeandearn-now91.example": "CL-04",
+  "domain:taskearn-gov121.example": "CL-04",
+  "domain:likeandearn-now126.example": "CL-04",
+  "domain:likeandearn-gov367.example": "CL-04",
+  "domain:taskearn-gov64.example": "CL-04",
+  "domain:quickpaisa-app508.example": "CL-05",
+  "ip:203.0.113.68": "CL-05",
+  "tracker:UA-25358836-1": "CL-05",
+  "upi:help.7087@demopay": "CL-05",
+  "telegram:tg:@quickpaisa_846": "CL-05",
+  "domain:quickpaisa-pay102.example": "CL-05",
+  "ip:198.51.100.230": "CL-05",
+  "cert:cert:558d5f0ba3bfed6afb3363b8": "CL-05",
+  "upi:collect.1265@demopay": "CL-05",
+  "domain:instantloan-now88.example": "CL-05",
+  "ip:203.0.113.15": "CL-05",
+  "phone:+91 90000 22975": "CL-05",
+  "domain:instantloan-app153.example": "CL-05",
+  "telegram:tg:@paisaloan_714": "CL-05",
+  "phone:+91 90000 17606": "CL-05",
+  "domain:instantloan-in236.example": "CL-05",
+  "ip:203.0.113.248": "CL-05",
+  "domain:instantloan-gov798.example": "CL-05",
+  "ip:203.0.113.106": "CL-05",
+  "domain:paisaloan-app933.example": "CL-05",
+  "domain:easycash-app843.example": "CL-05",
+  "domain:quickpaisa-in766.example": "CL-05",
+  "domain:quickpaisa-help879.example": "CL-05",
+  "domain:loanapp-in679.example": "CL-05",
+  "upi:pay.4412@demopay": "CL-05",
+  "upi:collect.9929@exampleupi": "CL-05",
+  "domain:quickpaisa-app333.example": "CL-05",
+  "domain:paisaloan-pay856.example": "CL-05",
+  "domain:instantloan-app76.example": "CL-05",
+  "cert:cert:3d2de7a377a6df7ee0cc8132": "CL-05",
+  "domain:instantloan-in681.example": "CL-05",
+  "ip:198.51.100.160": "CL-05",
+  "tracker:UA-52514007-1": "CL-05",
+  "domain:loanapp-app820.example": "CL-05",
+  "phone:+91 90000 31349": "CL-05",
+  "domain:easycash-pay713.example": "CL-05",
+  "domain:loanapp-gov338.example": "CL-05",
+  "domain:quickpaisa-app803.example": "CL-05",
+  "domain:loanapp-pay316.example": "CL-05",
+  "domain:sebi-tips-app126.example": "CL-06",
+  "ip:198.51.100.26": "CL-06",
+  "cert:cert:8b920ef0728d9fc855e3e238": "CL-06",
+  "kit:kit:e5b78691f25b7369": "CL-06",
+  "upi:help.4489@demopay": "CL-06",
+  "telegram:tg:@meridianinvest_987": "CL-06",
+  "phone:+91 90000 68725": "CL-06",
+  "domain:ipo-allot-in176.example": "CL-06",
+  "ip:192.0.2.3": "CL-06",
+  "tracker:UA-63223127-1": "CL-06",
+  "domain:meridian-vip-in379.example": "CL-06",
+  "upi:help.6204@exampleupi": "CL-06",
+  "domain:sebi-tips-now596.example": "CL-06",
+  "telegram:tg:@ipo_allot_277": "CL-06",
+  "domain:sebi-tips-app151.example": "CL-06",
+  "phone:+91 90000 38939": "CL-06",
+  "domain:meridianinvest-pay401.example": "CL-06",
+  "ip:192.0.2.201": "CL-06",
+  "domain:ipo-allot-in543.example": "CL-06",
+  "domain:meridianinvest-app87.example": "CL-06",
+  "ip:192.0.2.167": "CL-06",
+  "domain:ipo-allot-in269.example": "CL-06",
+  "ip:203.0.113.81": "CL-06",
+  "domain:meridian-vip-app666.example": "CL-06",
+  "domain:meridianinvest-now140.example": "CL-06",
+  "cert:cert:066f0819cdd60f20010d9454": "CL-06",
+  "tracker:UA-98066103-1": "CL-06",
+  "upi:pay.6043@testbank": "CL-06",
+  "upi:pay.100@exampleupi": "CL-06",
+  "phone:+91 90000 89433": "CL-06",
+  "domain:meridian-vip-pay739.example": "CL-06",
+  "domain:sebi-tips-now735.example": "CL-06",
+  "domain:ipo-allot-in375.example": "CL-06",
+  "domain:meridian-secu-gov732.example": "CL-06",
+  "ip:198.51.100.55": "CL-06",
+  "domain:ipo-allot-in851.example": "CL-06",
+  "domain:sebi-tips-pay142.example": "CL-06",
+  "domain:sebi-tips-help833.example": "CL-06",
+  "domain:meridian-secu-gov658.example": "CL-06",
+  "domain:ipo-allot-help66.example": "CL-06",
+  "domain:clinic-jaipur316.example": null,
+  "cert:cert:961ef00e5b716e8b903a7424": null,
+  "domain:florist-surat522.example": null,
+  "domain:florist-surat769.example": null,
+  "domain:garage-jaipur260.example": null,
+  "domain:tuition-kochi756.example": null,
+  "domain:tuition-agra527.example": null,
+  "domain:print-kochi940.example": null,
+  "domain:studio-jaipur704.example": null,
+  "domain:garage-surat681.example": null,
+  "domain:print-agra335.example": null,
+  "domain:kirana-surat320.example": null,
+  "domain:tailor-jaipur919.example": null,
+  "domain:print-jaipur320.example": null,
+  "domain:sweets-surat919.example": null,
+  "domain:garage-pune401.example": null,
+  "domain:tuition-surat304.example": null,
+  "domain:tuition-jaipur611.example": null,
+  "domain:tuition-jaipur662.example": null,
+  "domain:hardware-jaipur653.example": null,
+  "domain:tailor-agra834.example": null,
+  "domain:hardware-pune110.example": null,
+  "domain:garage-jaipur912.example": null,
+  "domain:florist-pune405.example": null,
+  "domain:kirana-agra942.example": null,
+  "domain:studio-surat687.example": null,
+  "domain:bakery-kochi163.example": null,
+  "domain:tailor-pune942.example": null,
+  "domain:bakery-surat316.example": null,
+  "domain:tailor-pune159.example": null,
+  "cert:cert:4a00d0e9be0f5c33f485221f": null,
+  "domain:florist-agra875.example": null,
+  "domain:clinic-kochi828.example": null,
+  "domain:tuition-surat535.example": null,
+  "domain:hardware-kochi819.example": null,
+  "domain:studio-agra256.example": null,
+  "domain:cycles-jaipur695.example": null,
+  "domain:cycles-agra919.example": null,
+  "domain:tailor-agra613.example": null,
+  "domain:florist-surat424.example": null,
+  "domain:kirana-agra97.example": null,
+  "domain:tailor-surat795.example": null,
+  "domain:print-kochi429.example": null,
+  "domain:studio-agra254.example": null,
+  "domain:hardware-agra329.example": null,
+  "domain:garage-pune833.example": null,
+  "domain:bakery-jaipur58.example": null,
+  "domain:florist-jaipur384.example": null,
+  "domain:clinic-surat812.example": null,
+  "domain:garage-pune712.example": null,
+  "domain:print-agra196.example": null,
+  "domain:tuition-jaipur218.example": null,
+  "domain:hardware-jaipur925.example": null,
+  "domain:garage-kochi801.example": null,
+  "domain:tuition-kochi500.example": null,
+  "domain:tailor-jaipur138.example": null,
+  "domain:clinic-kochi979.example": null,
+  "domain:florist-kochi361.example": null,
+  "domain:cycles-delhi912.example": null,
+  "ip:203.0.113.14": null,
+  "domain:florist-ooty983.example": null,
+  "ip:192.0.2.47": null,
+  "domain:cycles-ooty878.example": null,
+  "ip:203.0.113.89": null,
+  "domain:florist-ooty81.example": null,
+  "ip:192.0.2.205": null,
+  "domain:cycles-delhi721.example": null,
+  "ip:192.0.2.81": null,
+  "domain:cycles-ooty271.example": null,
+  "ip:192.0.2.18": null,
+  "domain:bakery-delhi328.example": null,
+  "ip:198.51.100.21": null,
+  "domain:tuition-goa475.example": null,
+  "ip:203.0.113.92": null,
+  "domain:expired-a715.example": null,
+  "domain:expired-b84.example": null,
+  "domain:forsale-b709.example": null,
+  "domain:expired-a259.example": null,
+  "domain:expired-a924.example": null,
+  "domain:parked-a191.example": null,
+  "domain:forsale-b720.example": null,
+  "domain:forsale-a312.example": null,
+  "domain:expired-a489.example": null,
+  "domain:parked-a866.example": null,
+  "domain:expired-b979.example": null,
+  "domain:parked-b337.example": null,
+  "domain:parked-a875.example": null,
+  "domain:expired-b918.example": null,
+  "domain:forsale-a523.example": null,
+  "domain:parked-b516.example": null,
+  "domain:parked-b712.example": null,
+  "domain:parked-b900.example": null,
+  "domain:expired-b490.example": null,
+  "domain:parked-a799.example": null,
+  "domain:expired-b628.example": null,
+  "domain:forsale-b466.example": null,
+  "domain:phish-awareness-lab-edu283.example": null,
+  "ip:203.0.113.225": null,
+  "tracker:UA-46832198-9": null,
+  "domain:phish-awareness-lab-edu822.example": null,
+  "ip:192.0.2.193": null,
+  "tracker:UA-23047206-9": null,
+  "domain:phish-awareness-lab-edu276.example": null,
+  "ip:198.51.100.148": null,
+  "tracker:UA-99864850-9": null,
+  "domain:phish-awareness-lab-edu99.example": null,
+  "ip:192.0.2.208": null,
+  "tracker:UA-54778867-9": null,
+  "domain:phish-awareness-lab-edu153.example": null,
+  "ip:203.0.113.124": null,
+  "tracker:UA-66457577-9": null,
+  "domain:phish-awareness-lab-edu137.example": null,
+  "ip:203.0.113.58": null,
+  "tracker:UA-59684314-9": null,
+  "domain:meridiansec.example": null,
+  "ip:192.0.2.227": null,
+  "domain:apexwealth-pune.example": null,
+  "ip:192.0.2.136": null,
+  "domain:apexwealthllp.example": null,
+  "ip:192.0.2.16": null,
+  "domain:sunrise-mfi.example": null,
+  "ip:192.0.2.70": null,
+  "domain:bharatcourier.example": null,
+  "ip:192.0.2.55": null,
+  "domain:unitysfb.example": null,
+  "ip:198.51.100.212": null,
+  "domain:kaveritextiles.example": null,
+  "ip:192.0.2.248": null,
+  "domain:lotusagro.example": null,
+  "ip:192.0.2.236": null,
+  "domain:indusdigipay.example": null,
+  "ip:198.51.100.245": null,
+  "domain:silverline-logistics.example": null,
+  "ip:203.0.113.164": null,
+  "domain:himalayabrew.example": null,
+  "ip:198.51.100.38": null
+ },
+ "bridging": {
+  "kit:kit:7012aafbf2f5bafc": [
+   "CL-02",
+   "CL-05"
+  ]
+ }
+}

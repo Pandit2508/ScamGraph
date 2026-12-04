@@ -1,0 +1,528 @@
+{
+ "title": "Case file: stock-tips group operation (CL-06)",
+ "seed": "ipo-allot-help66.example",
+ "generated_from": "synthetic world (all data fictional)",
+ "cluster": "CL-06",
+ "summary": "This looks like one operation running a 'stock-tips group' scam that imitates Meridian Securities Ltd. Between 2026-10-21 and 2026-11-22 it used 20 look-alike web addresses, each alive for only ~4.4 days (about 4.4 new ones a week), but it kept re-using the same tracking code (UA-63223127-1, UA-98066103-1), certificate and phishing kit. Victims were told to pay 4 UPI IDs, contact 3 phone numbers and 2 Telegram channels. Mean link confidence 0.95. These are links between infrastructure, not findings about any person; each row below shows its evidence. Treat as 'likely same operation' pending verification.",
+ "top_3_actions": [
+  "Banks / UPI PSPs (via NPCI nodal contacts): Review and, under lawful process, restrict 4 UPI collection IDs; trace settlement accounts.",
+  "Registrars and hosting providers: Suspend 2 still-live domains (last seen within 3 days of 2026-11-22) and review 6 dedicated servers.",
+  "Telecom operators / DoT: Verify and act on 3 numbers used on the scam pages and cash-out."
+ ],
+ "profile": {
+  "id": "CL-06",
+  "theme": "stock-tips group",
+  "brands": [
+   "Meridian Securities Ltd"
+  ],
+  "records": 24,
+  "domains": 20,
+  "active_window": [
+   "2026-10-21",
+   "2026-11-22"
+  ],
+  "avg_domain_life_days": 4.4,
+  "new_domains_per_week": 4.4,
+  "top_fingerprints": [
+   {
+    "kind": "kit",
+    "value": "kit:e5b78691f25b7369",
+    "seen_in": 11,
+    "note": ""
+   },
+   {
+    "kind": "cert",
+    "value": "cert:8b920ef0728d9fc855e3e238",
+    "seen_in": 9,
+    "note": ""
+   },
+   {
+    "kind": "tracker",
+    "value": "UA-98066103-1",
+    "seen_in": 9,
+    "note": ""
+   },
+   {
+    "kind": "tracker",
+    "value": "UA-63223127-1",
+    "seen_in": 8,
+    "note": ""
+   },
+   {
+    "kind": "upi",
+    "value": "help.4489@demopay",
+    "seen_in": 7,
+    "note": ""
+   },
+   {
+    "kind": "upi",
+    "value": "pay.100@exampleupi",
+    "seen_in": 7,
+    "note": ""
+   }
+  ],
+  "upi": [
+   "help.4489@demopay",
+   "help.6204@exampleupi",
+   "pay.100@exampleupi",
+   "pay.6043@testbank"
+  ],
+  "phones": [
+   "+91 90000 38939",
+   "+91 90000 68725",
+   "+91 90000 89433"
+  ],
+  "telegram": [
+   "tg:@ipo_allot_277",
+   "tg:@meridianinvest_987"
+  ],
+  "link_confidence_mean": 0.95
+ },
+ "indicators": [
+  {
+   "indicator": "domain:ipo-allot-help66.example",
+   "confidence": 1.0,
+   "evidence": "the seed itself"
+  },
+  {
+   "indicator": "domain:ipo-allot-in851.example",
+   "confidence": 0.98,
+   "evidence": "ipo-allot-help66.example -> ipo-allot-in851.example: same UPI collection ID pay.6043@testbank (w=0.95); same tracking/analytics ID UA-98066103-1 (w=0.90); same nameserver ns1.fastdns.example (w=0.05) => link 1.00 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:meridian-vip-pay739.example",
+   "confidence": 0.98,
+   "evidence": "ipo-allot-help66.example -> meridian-vip-pay739.example: same tracking/analytics ID UA-98066103-1 (w=0.90); same phone number +91 90000 68725 (w=0.90); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85) => link 1.00 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:meridianinvest-now140.example",
+   "confidence": 0.98,
+   "evidence": "ipo-allot-help66.example -> meridianinvest-now140.example: same UPI collection ID pay.6043@testbank (w=0.95); same tracking/analytics ID UA-98066103-1 (w=0.90); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85) => link 1.00 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:sebi-tips-pay142.example",
+   "confidence": 0.98,
+   "evidence": "ipo-allot-help66.example -> sebi-tips-pay142.example: same UPI collection ID pay.6043@testbank (w=0.95); same tracking/analytics ID UA-98066103-1 (w=0.90); same nameserver ns1.fastdns.example (w=0.05) => link 1.00 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:meridian-secu-gov658.example",
+   "confidence": 0.97,
+   "evidence": "ipo-allot-help66.example -> meridian-secu-gov658.example: same tracking/analytics ID UA-98066103-1 (w=0.90); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:sebi-tips-help833.example",
+   "confidence": 0.97,
+   "evidence": "ipo-allot-help66.example -> sebi-tips-help833.example: same tracking/analytics ID UA-98066103-1 (w=0.90); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:ipo-allot-in176.example",
+   "confidence": 0.96,
+   "evidence": "meridian-vip-pay739.example -> ipo-allot-in176.example: same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60); same server IP 192.0.2.3 (w=0.50) => link 0.98 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:ipo-allot-in269.example",
+   "confidence": 0.96,
+   "evidence": "meridianinvest-now140.example -> ipo-allot-in269.example: same UPI collection ID help.6204@exampleupi (w=0.95); same tracking/analytics ID UA-63223127-1 (w=0.90); same TLS certificate fingerprint cert:8b920ef0728d9fc855e3e238 (w=0.85) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:ipo-allot-in375.example",
+   "confidence": 0.96,
+   "evidence": "meridian-vip-pay739.example -> ipo-allot-in375.example: same UPI collection ID pay.100@exampleupi (w=0.95); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:ipo-allot-in543.example",
+   "confidence": 0.96,
+   "evidence": "meridianinvest-now140.example -> ipo-allot-in543.example: same UPI collection ID help.4489@demopay (w=0.95); same tracking/analytics ID UA-63223127-1 (w=0.90); same Telegram channel tg:@meridianinvest_987 (w=0.90) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:meridian-secu-gov732.example",
+   "confidence": 0.96,
+   "evidence": "meridian-vip-pay739.example -> meridian-secu-gov732.example: same UPI collection ID pay.100@exampleupi (w=0.95); same tracking/analytics ID UA-98066103-1 (w=0.90); same Telegram channel tg:@meridianinvest_987 (w=0.90) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:meridian-vip-app666.example",
+   "confidence": 0.96,
+   "evidence": "meridian-vip-pay739.example -> meridian-vip-app666.example: same Telegram channel tg:@meridianinvest_987 (w=0.90); same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:meridian-vip-in379.example",
+   "confidence": 0.96,
+   "evidence": "meridianinvest-now140.example -> meridian-vip-in379.example: same UPI collection ID help.6204@exampleupi (w=0.95); same tracking/analytics ID UA-63223127-1 (w=0.90); same TLS certificate fingerprint cert:8b920ef0728d9fc855e3e238 (w=0.85) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:meridianinvest-pay401.example",
+   "confidence": 0.96,
+   "evidence": "meridianinvest-now140.example -> meridianinvest-pay401.example: same UPI collection ID help.6204@exampleupi (w=0.95); same server IP 192.0.2.201 (w=0.50); same nameserver ns1.fastdns.example (w=0.05) => link 0.98 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:sebi-tips-app126.example",
+   "confidence": 0.96,
+   "evidence": "meridian-vip-pay739.example -> sebi-tips-app126.example: same Telegram channel tg:@meridianinvest_987 (w=0.90); same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:sebi-tips-app151.example",
+   "confidence": 0.96,
+   "evidence": "meridianinvest-now140.example -> sebi-tips-app151.example: same UPI collection ID help.4489@demopay (w=0.95); same tracking/analytics ID UA-63223127-1 (w=0.90); same TLS certificate fingerprint cert:8b920ef0728d9fc855e3e238 (w=0.85) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:sebi-tips-now596.example",
+   "confidence": 0.96,
+   "evidence": "meridianinvest-now140.example -> sebi-tips-now596.example: same tracking/analytics ID UA-63223127-1 (w=0.90); same TLS certificate fingerprint cert:8b920ef0728d9fc855e3e238 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:sebi-tips-now735.example",
+   "confidence": 0.96,
+   "evidence": "meridian-vip-pay739.example -> sebi-tips-now735.example: same UPI collection ID pay.100@exampleupi (w=0.95); same tracking/analytics ID UA-98066103-1 (w=0.90); same nameserver ns1.fastdns.example (w=0.05) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "upi:help.4489@demopay",
+   "confidence": 0.95,
+   "evidence": "upi used by sebi-tips-app126.example, which is linked to the seed by: same Telegram channel tg:@meridianinvest_987 (w=0.90); same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "upi:help.6204@exampleupi",
+   "confidence": 0.95,
+   "evidence": "upi used by meridian-vip-app666.example, which is linked to the seed by: same Telegram channel tg:@meridianinvest_987 (w=0.90); same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "upi:pay.100@exampleupi",
+   "confidence": 0.95,
+   "evidence": "upi used by ipo-allot-in375.example, which is linked to the seed by: same UPI collection ID pay.100@exampleupi (w=0.95); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [2 hops from seed]"
+  },
+  {
+   "indicator": "upi:pay.6043@testbank",
+   "confidence": 0.95,
+   "evidence": "upi used by ipo-allot-help66.example, whose record contains the seed domain ipo-allot-help66.example [0 hops]"
+  },
+  {
+   "indicator": "domain:meridianinvest-app87.example",
+   "confidence": 0.94,
+   "evidence": "sebi-tips-help833.example -> meridianinvest-app87.example: same Telegram channel tg:@ipo_allot_277 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60); same nameserver ns1.fastdns.example (w=0.05) => link 0.96 [2 hops from seed]"
+  },
+  {
+   "indicator": "phone:+91 90000 38939",
+   "confidence": 0.9,
+   "evidence": "phone used by ipo-allot-in851.example, which is linked to the seed by: same UPI collection ID pay.6043@testbank (w=0.95); same tracking/analytics ID UA-98066103-1 (w=0.90); same nameserver ns1.fastdns.example (w=0.05) => link 1.00 [1 hop from seed]"
+  },
+  {
+   "indicator": "phone:+91 90000 68725",
+   "confidence": 0.9,
+   "evidence": "phone used by ipo-allot-help66.example, whose record contains the seed domain ipo-allot-help66.example [0 hops]"
+  },
+  {
+   "indicator": "phone:+91 90000 89433",
+   "confidence": 0.9,
+   "evidence": "phone used by sebi-tips-help833.example, which is linked to the seed by: same tracking/analytics ID UA-98066103-1 (w=0.90); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "telegram:tg:@ipo_allot_277",
+   "confidence": 0.9,
+   "evidence": "telegram used by meridianinvest-app87.example, which is linked to the seed by: same Telegram channel tg:@ipo_allot_277 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60); same nameserver ns1.fastdns.example (w=0.05) => link 0.96 [2 hops from seed]"
+  },
+  {
+   "indicator": "telegram:tg:@meridianinvest_987",
+   "confidence": 0.9,
+   "evidence": "telegram used by meridian-vip-app666.example, which is linked to the seed by: same Telegram channel tg:@meridianinvest_987 (w=0.90); same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "tracker:UA-63223127-1",
+   "confidence": 0.9,
+   "evidence": "tracker used by meridian-vip-app666.example, which is linked to the seed by: same Telegram channel tg:@meridianinvest_987 (w=0.90); same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "tracker:UA-98066103-1",
+   "confidence": 0.9,
+   "evidence": "tracker used by ipo-allot-help66.example, whose record contains the seed domain ipo-allot-help66.example [0 hops]"
+  },
+  {
+   "indicator": "cert:cert:066f0819cdd60f20010d9454",
+   "confidence": 0.85,
+   "evidence": "cert used by ipo-allot-help66.example, whose record contains the seed domain ipo-allot-help66.example [0 hops]"
+  },
+  {
+   "indicator": "cert:cert:8b920ef0728d9fc855e3e238",
+   "confidence": 0.85,
+   "evidence": "cert used by meridian-vip-app666.example, which is linked to the seed by: same Telegram channel tg:@meridianinvest_987 (w=0.90); same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "kit:kit:e5b78691f25b7369",
+   "confidence": 0.6,
+   "evidence": "kit used by ipo-allot-help66.example, whose record contains the seed domain ipo-allot-help66.example [0 hops]"
+  },
+  {
+   "indicator": "ip:192.0.2.167",
+   "confidence": 0.5,
+   "evidence": "ip used by ipo-allot-help66.example, whose record contains the seed domain ipo-allot-help66.example [0 hops]"
+  },
+  {
+   "indicator": "ip:192.0.2.201",
+   "confidence": 0.5,
+   "evidence": "ip used by meridianinvest-now140.example, which is linked to the seed by: same UPI collection ID pay.6043@testbank (w=0.95); same tracking/analytics ID UA-98066103-1 (w=0.90); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85) => link 1.00 [1 hop from seed]"
+  },
+  {
+   "indicator": "ip:192.0.2.3",
+   "confidence": 0.5,
+   "evidence": "ip used by meridian-vip-app666.example, which is linked to the seed by: same Telegram channel tg:@meridianinvest_987 (w=0.90); same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "ip:198.51.100.26",
+   "confidence": 0.5,
+   "evidence": "ip used by sebi-tips-app126.example, which is linked to the seed by: same Telegram channel tg:@meridianinvest_987 (w=0.90); same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "ip:198.51.100.55",
+   "confidence": 0.5,
+   "evidence": "ip used by meridian-secu-gov732.example, which is linked to the seed by: same UPI collection ID pay.100@exampleupi (w=0.95); same tracking/analytics ID UA-98066103-1 (w=0.90); same Telegram channel tg:@meridianinvest_987 (w=0.90) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "ip:203.0.113.81",
+   "confidence": 0.5,
+   "evidence": "ip used by ipo-allot-in375.example, which is linked to the seed by: same UPI collection ID pay.100@exampleupi (w=0.95); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [2 hops from seed]"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-21",
+   "event": "New TLS certificate fingerprint first appears: cert:8b920ef0728d9fc85"
+  },
+  {
+   "date": "2026-10-21",
+   "event": "New UPI collection ID first appears: help.4489@demopay"
+  },
+  {
+   "date": "2026-10-21",
+   "event": "Domain sebi-tips-app126.example appears, server 198.51.100.26, cert cert:8b920ef07..."
+  },
+  {
+   "date": "2026-10-22",
+   "event": "New tracking/analytics ID first appears: UA-63223127-1"
+  },
+  {
+   "date": "2026-10-22",
+   "event": "New UPI collection ID first appears: help.6204@exampleupi"
+  },
+  {
+   "date": "2026-10-22",
+   "event": "Domain ipo-allot-in176.example appears, server 192.0.2.3, tracker UA-63223127-1, cert cert:8b920ef07..."
+  },
+  {
+   "date": "2026-10-22",
+   "event": "UPI help.6204@exampleupi seen collecting; linked phone +91 90000 38939"
+  },
+  {
+   "date": "2026-10-23",
+   "event": "Domain meridian-vip-in379.example appears, server 192.0.2.250, tracker UA-63223127-1, cert cert:8b920ef07..."
+  },
+  {
+   "date": "2026-10-25",
+   "event": "Domain sebi-tips-now596.example appears, server 192.0.2.3, tracker UA-63223127-1, cert cert:8b920ef07..."
+  },
+  {
+   "date": "2026-10-25",
+   "event": "Domain sebi-tips-app151.example appears, server 198.51.100.26, tracker UA-63223127-1, cert cert:8b920ef07..."
+  },
+  {
+   "date": "2026-10-27",
+   "event": "Domain meridianinvest-pay401.example appears, server 192.0.2.201"
+  },
+  {
+   "date": "2026-10-27",
+   "event": "UPI help.4489@demopay seen collecting; linked phone +91 90000 89433"
+  },
+  {
+   "date": "2026-10-28",
+   "event": "Domain ipo-allot-in543.example appears, server 192.0.2.201, tracker UA-63223127-1, cert cert:8b920ef07..."
+  },
+  {
+   "date": "2026-10-30",
+   "event": "Domain meridianinvest-app87.example appears, server 192.0.2.167"
+  },
+  {
+   "date": "2026-10-31",
+   "event": "Domain ipo-allot-in269.example appears, server 203.0.113.81, tracker UA-63223127-1, cert cert:8b920ef07..."
+  },
+  {
+   "date": "2026-11-01",
+   "event": "New UPI collection ID first appears: pay.6043@testbank"
+  },
+  {
+   "date": "2026-11-01",
+   "event": "UPI pay.6043@testbank seen collecting; linked phone +91 90000 68725"
+  },
+  {
+   "date": "2026-11-02",
+   "event": "Domain meridian-vip-app666.example appears, server 192.0.2.3, tracker UA-63223127-1, cert cert:8b920ef07..."
+  },
+  {
+   "date": "2026-11-03",
+   "event": "New tracking/analytics ID first appears: UA-98066103-1"
+  },
+  {
+   "date": "2026-11-03",
+   "event": "New TLS certificate fingerprint first appears: cert:066f0819cdd60f200"
+  },
+  {
+   "date": "2026-11-03",
+   "event": "New UPI collection ID first appears: pay.100@exampleupi"
+  },
+  {
+   "date": "2026-11-03",
+   "event": "Domain meridianinvest-now140.example appears, server 192.0.2.201, tracker UA-63223127-1, cert cert:8b920ef07..."
+  },
+  {
+   "date": "2026-11-04",
+   "event": "Domain meridian-vip-pay739.example appears, server 192.0.2.3, tracker UA-98066103-1, cert cert:066f0819c..."
+  },
+  {
+   "date": "2026-11-05",
+   "event": "Domain sebi-tips-now735.example appears, server 198.51.100.250, tracker UA-98066103-1"
+  },
+  {
+   "date": "2026-11-06",
+   "event": "UPI pay.100@exampleupi seen collecting; linked phone +91 90000 38939"
+  },
+  {
+   "date": "2026-11-08",
+   "event": "Domain ipo-allot-in375.example appears, server 203.0.113.81, cert cert:066f0819c..."
+  },
+  {
+   "date": "2026-11-08",
+   "event": "Domain meridian-secu-gov732.example appears, server 198.51.100.55, tracker UA-98066103-1"
+  },
+  {
+   "date": "2026-11-10",
+   "event": "Domain ipo-allot-in851.example appears, server 198.51.100.55, tracker UA-98066103-1"
+  },
+  {
+   "date": "2026-11-12",
+   "event": "Domain sebi-tips-pay142.example appears, server 198.51.100.26, tracker UA-98066103-1"
+  },
+  {
+   "date": "2026-11-13",
+   "event": "Domain sebi-tips-help833.example appears, server 192.0.2.3, tracker UA-98066103-1, cert cert:066f0819c..."
+  },
+  {
+   "date": "2026-11-14",
+   "event": "Domain meridian-secu-gov658.example appears, server 192.0.2.250, tracker UA-98066103-1, cert cert:066f0819c..."
+  },
+  {
+   "date": "2026-11-16",
+   "event": "Domain ipo-allot-help66.example appears, server 192.0.2.167, tracker UA-98066103-1, cert cert:066f0819c..."
+  }
+ ],
+ "actions": [
+  {
+   "priority": 1,
+   "who": "Banks / UPI PSPs (via NPCI nodal contacts)",
+   "what": "Review and, under lawful process, restrict 4 UPI collection IDs; trace settlement accounts.",
+   "targets": [
+    "help.4489@demopay",
+    "help.6204@exampleupi",
+    "pay.100@exampleupi",
+    "pay.6043@testbank"
+   ]
+  },
+  {
+   "priority": 2,
+   "who": "Registrars and hosting providers",
+   "what": "Suspend 2 still-live domains (last seen within 3 days of 2026-11-22) and review 6 dedicated servers.",
+   "targets": [
+    "ipo-allot-help66.example",
+    "sebi-tips-help833.example",
+    "192.0.2.167",
+    "192.0.2.201",
+    "192.0.2.3",
+    "198.51.100.26",
+    "198.51.100.55",
+    "203.0.113.81"
+   ]
+  },
+  {
+   "priority": 3,
+   "who": "Telecom operators / DoT",
+   "what": "Verify and act on 3 numbers used on the scam pages and cash-out.",
+   "targets": [
+    "+91 90000 38939",
+    "+91 90000 68725",
+    "+91 90000 89433"
+   ]
+  },
+  {
+   "priority": 4,
+   "who": "Messaging platform trust & safety",
+   "what": "Report channels used to recruit/pay victims.",
+   "targets": [
+    "tg:@ipo_allot_277",
+    "tg:@meridianinvest_987"
+   ]
+  },
+  {
+   "priority": 5,
+   "who": "Certificate authority + CERT-In/I4C coordination",
+   "what": "Share fingerprints (cert, kit hash, tracker IDs) so new domains can be caught on arrival.",
+   "targets": [
+    "cert:066f0819cdd60f20010d9454",
+    "cert:8b920ef0728d9fc855e3e238",
+    "kit:e5b78691f25b7369",
+    "UA-63223127-1",
+    "UA-98066103-1"
+   ]
+  }
+ ],
+ "not_followed_weak_clues": [
+  {
+   "kind": "ns",
+   "value": "ns1.fastdns.example",
+   "shared_by_records": 126,
+   "weight": 0.05,
+   "not_followed": "shared by 126 records; following it would pull in up to 125 possibly unrelated records"
+  },
+  {
+   "kind": "registrar",
+   "value": "RegistrarOne",
+   "shared_by_records": 74,
+   "weight": 0.02,
+   "not_followed": "shared by 74 records; following it would pull in up to 73 possibly unrelated records"
+  },
+  {
+   "kind": "registrar",
+   "value": "DomainBazaar",
+   "shared_by_records": 70,
+   "weight": 0.02,
+   "not_followed": "shared by 70 records; following it would pull in up to 69 possibly unrelated records"
+  },
+  {
+   "kind": "registrar",
+   "value": "NameHaven Ltd",
+   "shared_by_records": 54,
+   "weight": 0.02,
+   "not_followed": "shared by 54 records; following it would pull in up to 53 possibly unrelated records"
+  },
+  {
+   "kind": "ip",
+   "value": "192.0.2.250",
+   "shared_by_records": 36,
+   "weight": 0.03,
+   "not_followed": "shared by 36 records; following it would pull in up to 35 possibly unrelated records"
+  },
+  {
+   "kind": "ip",
+   "value": "198.51.100.250",
+   "shared_by_records": 35,
+   "weight": 0.03,
+   "not_followed": "shared by 35 records; following it would pull in up to 34 possibly unrelated records"
+  },
+  {
+   "kind": "asn",
+   "value": "AS64505",
+   "shared_by_records": 20,
+   "weight": 0.02,
+   "not_followed": "shared by 20 records; following it would pull in up to 19 possibly unrelated records"
+  }
+ ],
+ "limits": [
+  "Links are probabilistic; confidences are shown per indicator.",
+  "Infrastructure only - no individuals are identified or profiled.",
+  "Shared-kit and shared-hosting overlaps were deliberately not used as proof."
+ ]
+}

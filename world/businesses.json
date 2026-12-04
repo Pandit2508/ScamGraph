@@ -1,0 +1,280 @@
+[
+ {
+  "id": "B01",
+  "name": "Meridian Securities Ltd",
+  "registry": {
+   "id": "U99999MH2005PLC000101",
+   "status": "Active",
+   "inc_date": "2005-03-14",
+   "city": "Mumbai"
+  },
+  "gst": {
+   "id": "27ZZMER1001A1Z5",
+   "status": "Active"
+  },
+  "regulator": {
+   "body": "SEBI",
+   "reg_no": "INZ000999901",
+   "category": "Stock Broker",
+   "status": "Active"
+  },
+  "official_domains": [
+   "meridiansec.example"
+  ],
+  "official_upi": [],
+  "official_phones": [
+   "+91 90001 10101"
+  ],
+  "note": "Real firm; impersonated by a stock-tips campaign"
+ },
+ {
+  "id": "B02",
+  "name": "Apex Wealth Advisors Pvt Ltd",
+  "registry": {
+   "id": "U99999MH2015PTC000202",
+   "status": "Active",
+   "inc_date": "2015-07-01",
+   "city": "Pune"
+  },
+  "gst": {
+   "id": "27ZZAPX2002A1Z5",
+   "status": "Active"
+  },
+  "regulator": {
+   "body": "SEBI",
+   "reg_no": "INA000999902",
+   "category": "Investment Adviser",
+   "status": "Active"
+  },
+  "official_domains": [
+   "apexwealth-pune.example"
+  ],
+  "official_upi": [],
+  "official_phones": [
+   "+91 90001 20202"
+  ],
+  "note": "Same-name pair (1/2)"
+ },
+ {
+  "id": "B03",
+  "name": "Apex Wealth Advisors LLP",
+  "registry": {
+   "id": "AAZ-0303",
+   "status": "Active",
+   "inc_date": "2021-01-20",
+   "city": "Jaipur"
+  },
+  "gst": {
+   "id": "08ZZAPX3003A1Z5",
+   "status": "Active"
+  },
+  "regulator": null,
+  "official_domains": [
+   "apexwealthllp.example"
+  ],
+  "official_upi": [],
+  "official_phones": [
+   "+91 90001 30303"
+  ],
+  "note": "Same-name pair (2/2); no SEBI record"
+ },
+ {
+  "id": "B04",
+  "name": "Sunrise Microfinance Pvt Ltd",
+  "registry": {
+   "id": "U99999KA2010PTC000404",
+   "status": "Struck off",
+   "inc_date": "2010-05-05",
+   "city": "Bengaluru"
+  },
+  "gst": {
+   "id": "29ZZSUN4004A1Z5",
+   "status": "Cancelled"
+  },
+  "regulator": {
+   "body": "RBI",
+   "reg_no": "N-13.99404",
+   "category": "NBFC-MFI",
+   "status": "Cancelled"
+  },
+  "official_domains": [
+   "sunrise-mfi.example"
+  ],
+  "official_upi": [],
+  "official_phones": [],
+  "note": "Closed company"
+ },
+ {
+  "id": "B05",
+  "name": "QuickPaisa Loans",
+  "registry": null,
+  "gst": null,
+  "regulator": null,
+  "official_domains": [],
+  "official_upi": [],
+  "official_phones": [],
+  "note": "Claimed-only business: no registry, GST or regulator record"
+ },
+ {
+  "id": "B06",
+  "name": "Bharat Courier Express Pvt Ltd",
+  "registry": {
+   "id": "U99999DL2008PTC000606",
+   "status": "Active",
+   "inc_date": "2008-09-09",
+   "city": "New Delhi"
+  },
+  "gst": {
+   "id": "07ZZBCE6006A1Z5",
+   "status": "Active"
+  },
+  "regulator": null,
+  "official_domains": [
+   "bharatcourier.example"
+  ],
+  "official_upi": [],
+  "official_phones": [
+   "+91 90001 60606"
+  ],
+  "note": "Real firm; brand abused by courier-fee campaign"
+ },
+ {
+  "id": "B07",
+  "name": "Unity Small Finance Bank Ltd",
+  "registry": {
+   "id": "U99999KA2017PLC000707",
+   "status": "Active",
+   "inc_date": "2017-04-01",
+   "city": "Bengaluru"
+  },
+  "gst": {
+   "id": "29ZZUNI7007A1Z5",
+   "status": "Active"
+  },
+  "regulator": {
+   "body": "RBI",
+   "reg_no": "SFB-99707",
+   "category": "Small Finance Bank",
+   "status": "Active"
+  },
+  "official_domains": [
+   "unitysfb.example"
+  ],
+  "official_upi": [],
+  "official_phones": [
+   "+91 90001 70707"
+  ],
+  "note": "Real firm; brand abused by KYC campaign"
+ },
+ {
+  "id": "B08",
+  "name": "Kaveri Textiles Pvt Ltd",
+  "registry": {
+   "id": "U99999TN2001PTC000808",
+   "status": "Active",
+   "inc_date": "2001-11-11",
+   "city": "Coimbatore"
+  },
+  "gst": {
+   "id": "33ZZKAV8008A1Z5",
+   "status": "Active"
+  },
+  "regulator": null,
+  "official_domains": [
+   "kaveritextiles.example"
+  ],
+  "official_upi": [],
+  "official_phones": [
+   "+91 90001 80808"
+  ],
+  "note": ""
+ },
+ {
+  "id": "B09",
+  "name": "Lotus Agro Foods Pvt Ltd",
+  "registry": {
+   "id": "U99999GJ2012PTC000909",
+   "status": "Active",
+   "inc_date": "2012-02-02",
+   "city": "Rajkot"
+  },
+  "gst": {
+   "id": "24ZZLOT9009A1Z5",
+   "status": "Active"
+  },
+  "regulator": null,
+  "official_domains": [
+   "lotusagro.example"
+  ],
+  "official_upi": [],
+  "official_phones": [],
+  "note": ""
+ },
+ {
+  "id": "B10",
+  "name": "Indus Digital Payments Pvt Ltd",
+  "registry": {
+   "id": "U99999MH2019PTC001010",
+   "status": "Active",
+   "inc_date": "2019-06-06",
+   "city": "Mumbai"
+  },
+  "gst": {
+   "id": "27ZZIND1010A1Z5",
+   "status": "Active"
+  },
+  "regulator": {
+   "body": "RBI",
+   "reg_no": "PA-99010",
+   "category": "Payment Aggregator",
+   "status": "Active"
+  },
+  "official_domains": [
+   "indusdigipay.example"
+  ],
+  "official_upi": [],
+  "official_phones": [
+   "+91 90001 11010"
+  ],
+  "note": ""
+ },
+ {
+  "id": "B11",
+  "name": "Silverline Logistics Pvt Ltd",
+  "registry": {
+   "id": "U99999HR2014PTC001111",
+   "status": "Active",
+   "inc_date": "2014-08-18",
+   "city": "Gurugram"
+  },
+  "gst": {
+   "id": "06ZZSIL1111A1Z5",
+   "status": "Suspended"
+  },
+  "regulator": null,
+  "official_domains": [
+   "silverline-logistics.example"
+  ],
+  "official_upi": [],
+  "official_phones": [],
+  "note": ""
+ },
+ {
+  "id": "B12",
+  "name": "Himalaya Brew Co",
+  "registry": {
+   "id": "U99999UT2020PTC001212",
+   "status": "Active",
+   "inc_date": "2020-10-10",
+   "city": "Dehradun"
+  },
+  "gst": null,
+  "regulator": null,
+  "official_domains": [
+   "himalayabrew.example"
+  ],
+  "official_upi": [],
+  "official_phones": [],
+  "note": "GST record not in registry extract"
+ }
+]
