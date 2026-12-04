@@ -1,4 +1,5 @@
 {
+ "found": true,
  "title": "Case file: stock-tips group operation (CL-06)",
  "seed": "ipo-allot-help66.example",
  "generated_from": "synthetic world (all data fictional)",
@@ -177,7 +178,7 @@
   {
    "indicator": "upi:help.4489@demopay",
    "confidence": 0.95,
-   "evidence": "upi used by sebi-tips-app126.example, which is linked to the seed by: same Telegram channel tg:@meridianinvest_987 (w=0.90); same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 1.00 [2 hops from seed]"
+   "evidence": "upi used by ipo-allot-in176.example, which is linked to the seed by: same phone number +91 90000 68725 (w=0.90); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60); same server IP 192.0.2.3 (w=0.50) => link 0.98 [2 hops from seed]"
   },
   {
    "indicator": "upi:help.6204@exampleupi",
@@ -187,7 +188,7 @@
   {
    "indicator": "upi:pay.100@exampleupi",
    "confidence": 0.95,
-   "evidence": "upi used by ipo-allot-in375.example, which is linked to the seed by: same UPI collection ID pay.100@exampleupi (w=0.95); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [2 hops from seed]"
+   "evidence": "upi used by meridian-vip-pay739.example, which is linked to the seed by: same tracking/analytics ID UA-98066103-1 (w=0.90); same phone number +91 90000 68725 (w=0.90); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85) => link 1.00 [1 hop from seed]"
   },
   {
    "indicator": "upi:pay.6043@testbank",
@@ -212,7 +213,7 @@
   {
    "indicator": "phone:+91 90000 89433",
    "confidence": 0.9,
-   "evidence": "phone used by sebi-tips-help833.example, which is linked to the seed by: same tracking/analytics ID UA-98066103-1 (w=0.90); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85); same phishing-kit file hash kit:e5b78691f25b7369 (w=0.60) => link 0.99 [1 hop from seed]"
+   "evidence": "phone used by meridianinvest-now140.example, which is linked to the seed by: same UPI collection ID pay.6043@testbank (w=0.95); same tracking/analytics ID UA-98066103-1 (w=0.90); same TLS certificate fingerprint cert:066f0819cdd60f20010d9454 (w=0.85) => link 1.00 [1 hop from seed]"
   },
   {
    "indicator": "telegram:tg:@ipo_allot_277",

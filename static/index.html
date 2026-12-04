@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scam Graph — Infrastructure &amp; Entity Intelligence</title>
+<style>
+  :root {
+    --bg: #0b1020;
+    --panel: #121933;
+    --panel2: #182142;
+    --border: #26325c;
+    --text: #e8edf7;
+    --muted: #9aa7c7;
+    --accent: #38bdf8;
+    --accent2: #818cf8;
+    --good: #22c55e;
+    --warn: #f59e0b;
+    --bad: #ef4444;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sans: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: var(--sans); font-size: 14px; line-height: 1.5;
+  }
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #172042 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 24px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .logo {
+    width: 36px; height: 36px; border-radius: 10px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    display: grid; place-items: center; font-weight: 800; color: #081022; font-size: 16px;
+  }
+  .brand h1 { margin: 0; font-size: 18px; letter-spacing: 0.2px; }
+  .brand small { color: var(--muted); display: block; font-size: 12px; }
+  .stats-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill {
+    background: var(--panel2); border: 1px solid var(--border);
+    padding: 4px 10px; border-radius: 999px; font-size: 12px; color: var(--muted);
+  }
+  .pill strong { color: var(--text); }
+  .pill.safe { border-color: rgba(34,197,94,0.4); color: #86efac; }
+  nav {
+    display: flex; gap: 6px; padding: 10px 24px;
+    background: #0e1428; border-bottom: 1px solid var(--border);
+    overflow-x: auto;
+  }
+  .tab-btn {
+    background: transparent; color: var(--muted); border: 1px solid transparent;
+    padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px;
+    white-space: nowrap; transition: 0.15s;
+  }
+  .tab-btn:hover { color: var(--text); background: var(--panel); }
+  .tab-btn.active {
+    color: #081022; background: var(--accent); border-color: var(--accent);
+  }
+  main { max-width: 1320px; margin: 0 auto; padding: 20px 24px 48px; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+  .card {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px 18px; margin-bottom: 16px;
+  }
+  .card h2, .card h3 { margin: 0 0 10px; font-size: 15px; }
+  .row { display: flex; flex-wrap: wrap; gap: 16px; }
+  .col { flex: 1; min-width: 280px; }
+  .col-2 { flex: 2; min-width: 360px; }
+  .search-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
+  input[type=text], textarea, select {
+    background: #090e1d; color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 10px 12px; font-family: var(--sans); font-size: 14px;
+  }
+  input[type=text] { flex: 1; min-width: 240px; font-family: var(--mono); font-size: 13px; }
+  textarea { width: 100%; min-height: 92px; resize: vertical; }
+  input:focus, textarea:focus, select:focus { outline: none; border-color: var(--accent); }
+  button.btn {
+    background: var(--accent); color: #081022; border: none; border-radius: 8px;
+    padding: 9px 16px; font-weight: 700; cursor: pointer; font-size: 13px; transition: 0.15s;
+  }
+  button.btn:hover { filter: brightness(1.08); }
+  button.btn.sec {
+    background: var(--panel2); color: var(--text); border: 1px solid var(--border);
+  }
+  button.btn.sm { padding: 5px 10px; font-size: 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .chip {
+    background: var(--panel2); border: 1px solid var(--border); color: var(--muted);
+    padding: 4px 10px; border-radius: 999px; font-size: 12px; cursor: pointer;
+  }
+  .chip:hover { border-color: var(--accent); color: var(--text); }
+  .chip.decoy { border-color: rgba(245,158,11,0.45); color: #fcd34d; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 16px; }
+  .kpi {
+    background: var(--panel2); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+  }
+  .kpi .lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+  .kpi .val { font-size: 20px; font-weight: 800; margin-top: 2px; }
+  .graph-wrap {
+    position: relative; background: #070b17; border: 1px solid var(--border);
+    border-radius: 12px; height: 450px; overflow: hidden;
+  }
+  svg#pivotSvg { width: 100%; height: 100%; display: block; cursor: grab; }
+  svg#pivotSvg:active { cursor: grabbing; }
+  .graph-legend {
+    position: absolute; top: 10px; left: 10px; background: rgba(11,16,32,0.88);
+    border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px;
+    font-size: 11px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; pointer-events: none;
+  }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+  .inspector {
+    background: #0d1327; border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px 14px; height: 450px; overflow-y: auto;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .mono { font-family: var(--mono); font-size: 12px; }
+  .badge {
+    display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700;
+    background: var(--panel2); border: 1px solid var(--border); color: var(--text);
+  }
+  .badge.good { background: rgba(34,197,94,0.15); border-color: rgba(34,197,94,0.5); color: #86efac; }
+  .badge.warn { background: rgba(245,158,11,0.15); border-color: rgba(245,158,11,0.5); color: #fcd34d; }
+  .badge.bad { background: rgba(239,68,68,0.15); border-color: rgba(239,68,68,0.5); color: #fca5a5; }
+  .badge.info { background: rgba(56,189,248,0.15); border-color: rgba(56,189,248,0.5); color: #7dd3fc; }
+  .bar-bg { width: 64px; height: 6px; background: #090e1d; border-radius: 99px; display: inline-block; vertical-align: middle; margin-right: 6px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--accent); }
+  .alert {
+    padding: 12px 14px; border-radius: 10px; margin-bottom: 14px; font-size: 13px;
+    border: 1px solid var(--border); background: var(--panel2);
+  }
+  .alert.warn { border-color: rgba(245,158,11,0.55); background: rgba(245,158,11,0.1); color: #fde68a; }
+  .alert.bad { border-color: rgba(239,68,68,0.55); background: rgba(239,68,68,0.1); color: #fecaca; }
+  .alert.good { border-color: rgba(34,197,94,0.5); background: rgba(34,197,94,0.1); color: #bbf7d0; }
+  .cluster-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px; }
+  .timeline { border-left: 2px solid var(--border); margin-left: 8px; padding-left: 16px; }
+  .tl-item { position: relative; margin-bottom: 10px; }
+  .tl-item::before {
+    content: ""; position: absolute; left: -21px; top: 6px; width: 8px; height: 8px;
+    border-radius: 50%; background: var(--accent);
+  }
+  .score-ring {
+    width: 110px; height: 110px; border-radius: 50%; display: grid; place-items: center;
+    font-size: 26px; font-weight: 800; border: 6px solid var(--border); flex-shrink: 0;
+  }
+  .muted { color: var(--muted); }
+  .clickable { color: var(--accent); cursor: pointer; text-decoration: underline dotted; }
+  details summary { cursor: pointer; color: var(--accent); font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">SG</div>
+    <div>
+      <h1>Scam Graph Investigator</h1>
+      <small>Infrastructure Pivot, Campaign Unmasking, Evidence Pack &amp; Business Kundli</small>
+    </div>
+  </div>
+  <div class="stats-bar" id="statsBar">
+    <span class="pill safe">Offline Synthetic World</span>
+    <span class="pill">Loading...</span>
+  </div>
+</header>
+
+<nav id="tabs">
+  <button class="tab-btn active" data-tab="pivot">Part A: Pivot Engine</button>
+  <button class="tab-btn" data-tab="clusters">Part B: Campaigns</button>
+  <button class="tab-btn" data-tab="casefile">Part C: Case File</button>
+  <button class="tab-btn" data-tab="kundli">Part D: Business Kundli</button>
+  <button class="tab-btn" data-tab="eval">Evaluator Scorecard</button>
+</nav>
+
+<main>
+  <!-- PART A: PIVOT ENGINE -->
+  <section id="tab-pivot" class="tab-panel active">
+    <div class="card">
+      <div class="search-bar">
+        <input id="pivotInput" type="text" placeholder="Enter seed: domain (.example), UPI ID, +91 phone, IP, cert:..., kit:..., UA-..., tg:@..." onkeydown="if(event.key==='Enter')runPivot()">
+        <button class="btn" onclick="runPivot()">Pivot Seed</button>
+        <button class="btn sec" onclick="openCaseFromPivot()">Generate Case File</button>
+      </div>
+      <div class="chips" id="pivotChips"></div>
+    </div>
+
+    <div id="pivotResults"></div>
+  </section>
+
+  <!-- PART B: CAMPAIGNS -->
+  <section id="tab-clusters" class="tab-panel">
+    <div class="card">
+      <h2>Recovered Scam Campaigns</h2>
+      <p class="muted" style="margin:0">Records are grouped via noisy-OR evidence links (&ge; 0.78). Shared phishing kits, common analytics snippets, and shared hosting IPs are isolated and never merge unrelated campaigns.</p>
+    </div>
+    <div class="cluster-grid" id="clustersGrid"></div>
+    <div class="card" style="margin-top:16px" id="bridgingCard"></div>
+  </section>
+
+  <!-- PART C: CASE FILE -->
+  <section id="tab-casefile" class="tab-panel">
+    <div class="card">
+      <div class="search-bar">
+        <input id="caseInput" type="text" placeholder="Enter any indicator seed to build an actionable case file" onkeydown="if(event.key==='Enter')runCase()">
+        <button class="btn" onclick="runCase()">Build Case File</button>
+        <button class="btn sec" id="btnPdf" onclick="downloadCase('pdf')" disabled>Download PDF</button>
+        <button class="btn sec" id="btnJson" onclick="downloadCase('json')" disabled>Download JSON</button>
+      </div>
+      <div class="chips" id="caseChips"></div>
+    </div>
+    <div id="caseResults"></div>
+  </section>
+
+  <!-- PART D: BUSINESS KUNDLI -->
+  <section id="tab-kundli" class="tab-panel">
+    <div class="card">
+      <h2 style="margin-bottom:8px">Business Kundli &amp; Claim Verifier</h2>
+      <textarea id="kundliInput" placeholder="Paste a WhatsApp/SMS/Telegram pitch or type a business name (e.g. Meridian Securities Ltd, Apex Wealth Advisors, QuickPaisa Loans)..."></textarea>
+      <div class="row" style="margin-top:10px; align-items:center; justify-content:space-between">
+        <div class="chips" id="kundliChips" style="margin-top:0"></div>
+        <div style="display:flex; gap:8px; align-items:center">
+          <select id="bizSelect" onchange="pickBusiness(this.value)">
+            <option value="">Inspect business registry...</option>
+          </select>
+          <button class="btn" onclick="runKundli()">Verify Entity</button>
+        </div>
+      </div>
+    </div>
+    <div id="kundliResults"></div>
+  </section>
+
+  <!-- EVALUATOR SCORECARD -->
+  <section id="tab-eval" class="tab-panel">
+    <div class="alert good">
+      <strong>Strict Isolation:</strong> <code>engine.py</code> never imports or reads <code>answer_key/</code>. This tab calls <code>evaluate.py</code> solely to score the engine's blind output against the planted ground truth.
+    </div>
+    <div id="evalResults"></div>
+  </section>
+</main>
+
+<script>
+let OVERVIEW = null;
+let CURRENT_PIVOT = null;
+let CURRENT_CASE_SEED = "";
+let ACTIVE_KIND_FILTER = "all";
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function switchTab(name) {
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
+  document.querySelectorAll(".tab-panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + name));
+}
+document.getElementById("tabs").addEventListener("click", e => {
+  if (e.target.classList.contains("tab-btn")) switchTab(e.target.dataset.tab);
+});
+
+async function api(url, opts) {
+  const res = await fetch(url, opts);
+  return await res.json();
+}
+
+async function init() {
+  OVERVIEW = await api("/api/overview");
+  const sb = document.getElementById("statsBar");
+  sb.innerHTML = `
+    <span class="pill safe">Offline Synthetic World</span>
+    <span class="pill"><strong>${OVERVIEW.records}</strong> Observations</span>
+    <span class="pill"><strong>${OVERVIEW.scored_indicators}</strong> Scored Indicators</span>
+    <span class="pill"><strong>${OVERVIEW.clusters_count}</strong> Campaigns</span>
+    <span class="pill"><strong>${OVERVIEW.businesses_count}</strong> Businesses</span>
+  `;
+
+  const chipsHtml = OVERVIEW.samples.map(s =>
+    `<span class="chip ${s.cluster ? "" : "decoy"}" onclick="pivotSeed('${esc(s.seed)}')">${esc(s.label)}</span>`
+  ).join("");
+  document.getElementById("pivotChips").innerHTML = chipsHtml;
+  document.getElementById("caseChips").innerHTML = OVERVIEW.samples.slice(0, 6).map(s =>
+    `<span class="chip" onclick="caseSeed('${esc(s.seed)}')">${esc(s.label)}</span>`
+  ).join("");
+
+  const msgChips = OVERVIEW.messages.map(m =>
+    `<span class="chip" onclick='loadMsg(${JSON.stringify(m.text)})'>${esc(m.id)}: ${esc(m.text.slice(0, 38))}...</span>`
+  ).join("");
+  document.getElementById("kundliChips").innerHTML = msgChips;
+
+  const firstSeed = (OVERVIEW.samples.find(s => s.cluster === "CL-06") || OVERVIEW.samples[0]).seed;
+  document.getElementById("pivotInput").value = firstSeed;
+  document.getElementById("caseInput").value = firstSeed;
+  document.getElementById("kundliInput").value = OVERVIEW.messages[0].text;
+
+  loadClusters();
+  loadBusinesses();
+  loadEval();
+  runPivot();
+  runCase();
+  runKundli();
+}
+
+function pivotSeed(seed) {
+  document.getElementById("pivotInput").value = seed;
+  switchTab("pivot");
+  runPivot();
+}
+function caseSeed(seed) {
+  document.getElementById("caseInput").value = seed;
+  switchTab("casefile");
+  runCase();
+}
+function openCaseFromPivot() {
+  const seed = document.getElementById("pivotInput").value.trim();
+  if (seed) caseSeed(seed);
+}
+function loadMsg(txt) {
+  document.getElementById("kundliInput").value = txt;
+  runKundli();
+}
+function pickBusiness(name) {
+  if (!name) return;
+  document.getElementById("kundliInput").value = name;
+  runKundli();
+}
+
+// ---------- PART A: PIVOT + INTERACTIVE SVG GRAPH ----------
+async function runPivot() {
+  const q = document.getElementById("pivotInput").value.trim();
+  if (!q) return;
+  const data = await api("/api/pivot?q=" + encodeURIComponent(q));
+  CURRENT_PIVOT = data;
+  ACTIVE_KIND_FILTER = "all";
+  renderPivot(data);
+}
+
+function renderPivot(d) {
+  const el = document.getElementById("pivotResults");
+  if (!d.found) {
+    el.innerHTML = `<div class="alert bad"><strong>Not found:</strong> ${esc(d.error || "Seed not found in this world.")}</div>`;
+    return;
+  }
+  const totalInd = d.indicators.length;
+  const weakCount = (d.weak_clues_not_followed || []).length;
+  const avoidedMax = (d.weak_clues_not_followed || []).reduce((m, w) => Math.max(m, w.shared_by_records - 1), 0);
+
+  const kindBtns = ["all", ...Object.keys(d.counts)].map(k => {
+    const cnt = k === "all" ? totalInd : d.counts[k];
+    return `<button class="chip ${ACTIVE_KIND_FILTER === k ? "active" : ""}" style="${ACTIVE_KIND_FILTER === k ? "background:var(--accent);color:#081022;border-color:var(--accent);font-weight:700" : ""}" onclick="setKindFilter('${k}')">${esc(k)} (${cnt})</button>`;
+  }).join("");
+
+  el.innerHTML = `
+    <div class="kpis">
+      <div class="kpi"><div class="lbl">Normalized Seed</div><div class="val mono" style="font-size:14px">${esc(d.normalized_seed || d.seed)}</div></div>
+      <div class="kpi"><div class="lbl">Cluster</div><div class="val">${d.cluster ? `<span class="badge info" style="font-size:15px">${esc(d.cluster)}</span>` : `<span class="badge warn">Unclustered</span>`}</div></div>
+      <div class="kpi"><div class="lbl">Connected Indicators</div><div class="val">${totalInd}</div></div>
+      <div class="kpi"><div class="lbl">Subgraph Records</div><div class="val">${d.graph.nodes.length}</div></div>
+      <div class="kpi"><div class="lbl">Weak Clues Pruned</div><div class="val" style="color:var(--warn)">${weakCount} <small class="muted" style="font-size:12px">(up to ${avoidedMax} avoided)</small></div></div>
+      <div class="kpi"><div class="lbl">Pivot Time</div><div class="val" style="color:var(--good)">${d.elapsed_ms} ms</div></div>
+    </div>
+
+    <div class="row">
+      <div class="col-2">
+        <div class="graph-wrap">
+          <div class="graph-legend">
+            <span><i class="dot" style="background:#f59e0b"></i>Seed Record</span>
+            <span><i class="dot" style="background:#38bdf8"></i>Domain (1+ hops)</span>
+            <span><i class="dot" style="background:#22c55e"></i>Cash-out UPI/Phone</span>
+            <span class="muted">Click node to inspect &bull; Drag to pan</span>
+          </div>
+          <svg id="pivotSvg" viewBox="0 0 800 450"></svg>
+        </div>
+      </div>
+      <div class="col">
+        <div class="inspector" id="nodeInspector">
+          <h3 style="margin-top:0">Node Inspector</h3>
+          <p class="muted">Click any node or edge in the network graph to inspect its indicators, confidence, and evidence path.</p>
+          <div id="weakSummary"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px">
+      <h3>Blast Radius Protection — Weak Clues Intentionally Not Followed</h3>
+      ${weakCount === 0 ? `<p class="muted">No weak shared clues on these records.</p>` : `
+      <table>
+        <thead><tr><th>Kind</th><th>Value</th><th>Shared By</th><th>Weight</th><th>Why Not Followed</th></tr></thead>
+        <tbody>${d.weak_clues_not_followed.map(w => `
+          <tr>
+            <td><span class="badge warn">${esc(w.kind)}</span></td>
+            <td class="mono">${esc(w.value)}</td>
+            <td>${w.shared_by_records} records</td>
+            <td class="mono">${w.weight}</td>
+            <td class="muted">${esc(w.not_followed)}</td>
+          </tr>`).join("")}
+        </tbody>
+      </table>`}
+    </div>
+
+    <div class="card">
+      <div class="row" style="justify-content:space-between; align-items:center; margin-bottom:10px">
+        <h3 style="margin:0">Connected Indicators &amp; Explanations</h3>
+        <input id="indTextFilter" type="text" placeholder="Filter indicators..." style="max-width:260px;padding:6px 10px" oninput="renderIndicatorRows()">
+      </div>
+      <div class="chips" style="margin-top:0;margin-bottom:10px">${kindBtns}</div>
+      <div style="overflow-x:auto">
+        <table>
+          <thead><tr><th>Conf.</th><th>Kind</th><th>Indicator (click to pivot)</th><th>Hops</th><th>Evidence / Reason</th></tr></thead>
+          <tbody id="indTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  `;
+
+  renderPivotGraph(d.graph);
+  renderWeakInspector(d);
+  renderIndicatorRows();
+}
+
+function setKindFilter(k) {
+  ACTIVE_KIND_FILTER = k;
+  renderPivot(CURRENT_PIVOT);
+}
+
+function renderIndicatorRows() {
+  const tbody = document.getElementById("indTableBody");
+  if (!tbody || !CURRENT_PIVOT) return;
+  const q = (document.getElementById("indTextFilter")?.value || "").toLowerCase();
+  const rows = CURRENT_PIVOT.indicators.filter(r =>
+    (ACTIVE_KIND_FILTER === "all" || r.kind === ACTIVE_KIND_FILTER) &&
+    (!q || r.value.toLowerCase().includes(q) || r.reason.toLowerCase().includes(q))
+  );
+  tbody.innerHTML = rows.map(r => `
+    <tr>
+      <td>
+        <span class="bar-bg"><span class="bar-fill" style="width:${Math.round(r.confidence * 100)}%;background:${r.confidence >= 0.9 ? "var(--good)" : "var(--accent)"}"></span></span>
+        <span class="mono">${r.confidence.toFixed(2)}</span>
+      </td>
+      <td><span class="badge">${esc(r.kind)}</span></td>
+      <td class="mono">
+        <span class="clickable" onclick="pivotSeed('${esc(r.value)}')">${esc(r.value)}</span>
+        ${r.caution ? `<div><span class="badge warn" style="margin-top:4px">${esc(r.caution)}</span></div>` : ""}
+      </td>
+      <td class="mono">${r.hops}</td>
+      <td>
+        <div>${esc(r.reason)}</div>
+        ${r.path && r.path.length ? `<details><summary>Path (${r.path.length} hop${r.path.length > 1 ? "s" : ""})</summary><ul style="margin:4px 0 0 16px;padding:0">${r.path.map(p => `<li class="mono" style="font-size:11px;color:var(--muted)">${esc(p)}</li>`).join("")}</ul></details>` : ""}
+      </td>
+    </tr>
+  `).join("");
+}
+
+function renderWeakInspector(d) {
+  const el = document.getElementById("weakSummary");
+  if (!el) return;
+  const top = d.graph.nodes[0];
+  if (top) inspectNode(top);
+}
+
+function inspectNode(n) {
+  const el = document.getElementById("nodeInspector");
+  if (!el) return;
+  const indHtml = Object.entries(n.indicators).map(([k, vs]) =>
+    `<div style="margin-bottom:6px"><span class="badge">${esc(k)}</span> <span class="mono">${vs.map(esc).join(", ")}</span></div>`
+  ).join("");
+  el.innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+      <h3 style="margin:0">${esc(n.id)} &mdash; ${n.is_seed ? "Seed Record" : esc(n.kind)}</h3>
+      <span class="badge ${n.is_seed ? "warn" : "info"}">Conf ${n.confidence.toFixed(2)} &bull; ${n.hops} hop</span>
+    </div>
+    <div class="mono" style="color:var(--accent);margin-bottom:8px;cursor:pointer" onclick="pivotSeed('${esc(n.label)}')">${esc(n.label)}</div>
+    <div class="muted" style="font-size:12px;margin-bottom:10px">
+      Theme: <strong>${esc(n.theme || "-")}</strong> &bull; Brand: <strong>${esc(n.brand || "-")}</strong><br>
+      Seen: ${esc(n.first_seen)} &rarr; ${esc(n.last_seen)} &bull; Cluster: ${esc(n.cluster || "None")}
+    </div>
+    <hr style="border:0;border-top:1px solid var(--border);margin:10px 0">
+    ${indHtml}
+  `;
+}
+
+function renderPivotGraph(graph) {
+  const svg = document.getElementById("pivotSvg");
+  if (!svg) return;
+  const W = 800, H = 450, cx = W / 2, cy = H / 2;
+  const nodes = graph.nodes.map(n => ({...n}));
+  const edges = graph.edges;
+  const byId = Object.fromEntries(nodes.map(n => [n.id, n]));
+
+  // Deterministic hop-ring layout + lightweight force relaxation
+  const byHop = {};
+  nodes.forEach(n => { (byHop[n.hops] = byHop[n.hops] || []).push(n); });
+  Object.entries(byHop).forEach(([hop, arr]) => {
+    const h = Number(hop);
+    const rad = h === 0 ? (arr.length === 1 ? 0 : 75) : Math.min(195, 95 + h * 72);
+    arr.forEach((n, idx) => {
+      const ang = (2 * Math.PI * idx) / arr.length - Math.PI / 2;
+      n.x = cx + rad * Math.cos(ang);
+      n.y = cy + rad * Math.sin(ang);
+    });
+  });
+
+  // Gentle repulsion pass so nodes never overlap
+  for (let iter = 0; iter < 50; iter++) {
+    for (let i = 0; i < nodes.length; i++) {
+      for (let j = i + 1; j < nodes.length; j++) {
+        const a = nodes[i], b = nodes[j];
+        let dx = b.x - a.x, dy = b.y - a.y;
+        let dist = Math.hypot(dx, dy) || 0.1;
+        if (dist < 52) {
+          const push = (52 - dist) * 0.25;
+          dx /= dist; dy /= dist;
+          if (!a.is_seed) { a.x -= dx * push; a.y -= dy * push; }
+          if (!b.is_seed) { b.x += dx * push; b.y += dy * push; }
+        }
+      }
+    }
+    nodes.forEach(n => {
+      n.x = Math.max(36, Math.min(W - 36, n.x));
+      n.y = Math.max(36, Math.min(H - 36, n.y));
+    });
+  }
+
+  let html = `<g id="viewport">`;
+  edges.forEach((e, idx) => {
+    const a = byId[e.source], b = byId[e.target];
+    if (!a || !b) return;
+    const op = Math.max(0.25, (e.confidence - 0.7) * 2.5);
+    const tip = e.reasons.map(r => `${r.why} ${r.value} (${r.weight})`).join(" | ");
+    html += `<line x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}"
+      stroke="#38bdf8" stroke-opacity="${op.toFixed(2)}" stroke-width="${(1 + (e.confidence - 0.75) * 8).toFixed(1)}">
+      <title>${esc(a.label)} ↔ ${esc(b.label)} | Link ${e.confidence}: ${esc(tip)}</title></line>`;
+  });
+
+  nodes.forEach((n, idx) => {
+    const fill = n.is_seed ? "#f59e0b" : n.kind === "cashout" ? "#22c55e" : "#38bdf8";
+    const r = n.is_seed ? 13 : n.hops === 1 ? 9 : 7.5;
+    const shortLbl = n.label.replace(".example", "").slice(0, 18);
+    html += `<g class="gnode" data-idx="${idx}" style="cursor:pointer">
+      <circle cx="${n.x.toFixed(1)}" cy="${n.y.toFixed(1)}" r="${r}" fill="${fill}" stroke="#081022" stroke-width="2">
+        <title>${esc(n.label)} (${n.kind}, conf ${n.confidence})</title>
+      </circle>
+      <text x="${n.x.toFixed(1)}" y="${(n.y + r + 11).toFixed(1)}" text-anchor="middle" fill="#cbd5e1" font-size="9" font-family="monospace">${esc(shortLbl)}</text>
+    </g>`;
+  });
+  html += `</g>`;
+  svg.innerHTML = html;
+
+  svg.querySelectorAll(".gnode").forEach(g => {
+    g.addEventListener("click", () => inspectNode(nodes[Number(g.dataset.idx)]));
+  });
+
+  // Panning
+  let pan = { x: 0, y: 0, down: false, sx: 0, sy: 0 };
+  const vp = svg.querySelector("#viewport");
+  svg.onmousedown = e => { if (e.target === svg) { pan.down = true; pan.sx = e.clientX - pan.x; pan.sy = e.clientY - pan.y; } };
+  window.onmouseup = () => { pan.down = false; };
+  window.onmousemove = e => {
+    if (!pan.down) return;
+    pan.x = e.clientX - pan.sx; pan.y = e.clientY - pan.sy;
+    vp.setAttribute("transform", `translate(${pan.x},${pan.y})`);
+  };
+}
+
+// ---------- PART B: CAMPAIGNS ----------
+async function loadClusters() {
+  const data = await api("/api/clusters");
+  const grid = document.getElementById("clustersGrid");
+  grid.innerHTML = data.clusters.map(c => {
+    const seedDom = Object.entries(data.assign).find(([k, v]) => v === c.id && k.startsWith("domain:"))?.[0]?.slice(7) || "";
+    return `
+    <div class="card" style="margin-bottom:0; display:flex; flex-direction:column; justify-content:space-between">
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <span class="badge info" style="font-size:13px">${esc(c.id)}</span>
+          <span class="badge good">Mean Conf ${c.link_confidence_mean}</span>
+        </div>
+        <h3 style="margin-bottom:4px;text-transform:capitalize">${esc(c.theme)}</h3>
+        <div class="muted" style="margin-bottom:10px">Imitates: <strong>${esc(c.brands.join(", ") || "N/A")}</strong></div>
+        <div class="kpis" style="grid-template-columns:repeat(3,1fr);margin-bottom:10px">
+          <div class="kpi" style="padding:8px"><div class="lbl">Domains</div><div class="val" style="font-size:16px">${c.domains}</div></div>
+          <div class="kpi" style="padding:8px"><div class="lbl">Life</div><div class="val" style="font-size:16px">${c.avg_domain_life_days}d</div></div>
+          <div class="kpi" style="padding:8px"><div class="lbl">Churn/wk</div><div class="val" style="font-size:16px">${c.new_domains_per_week}</div></div>
+        </div>
+        <div style="font-size:12px;margin-bottom:8px">
+          <span class="muted">Window:</span> <span class="mono">${esc(c.active_window[0])} &rarr; ${esc(c.active_window[1])}</span><br>
+          <span class="muted">UPIs (${c.upi.length}):</span> <span class="mono">${c.upi.slice(0,2).map(esc).join(", ")}${c.upi.length>2?" ...":""}</span><br>
+          <span class="muted">Phones (${c.phones.length}):</span> <span class="mono">${c.phones.slice(0,2).map(esc).join(", ")}</span>
+        </div>
+        <div style="font-size:12px;margin-bottom:12px">
+          <div class="muted" style="margin-bottom:4px">Top Fingerprints:</div>
+          ${c.top_fingerprints.slice(0,4).map(f => `
+            <div style="margin-bottom:3px">
+              <span class="badge ${f.note ? "warn" : ""}">${esc(f.kind)}</span>
+              <span class="mono">${esc(f.value.slice(0,24))}</span>
+              <span class="muted">(${f.seen_in})</span>
+              ${f.note ? `<span class="badge warn">shared decoy</span>` : ""}
+            </div>`).join("")}
+        </div>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="btn sm" onclick="pivotSeed('${esc(seedDom)}')">Pivot Cluster</button>
+        <button class="btn sec sm" onclick="caseSeed('${esc(seedDom)}')">Case File</button>
+      </div>
+    </div>`;
+  }).join("");
+
+  const br = Object.entries(data.bridging || {});
+  document.getElementById("bridgingCard").innerHTML = `
+    <h3>Cross-Cluster / Shared Decoy Artifacts (${br.length})</h3>
+    <p class="muted">These indicators appeared in multiple clusters and were excluded as linking evidence so unrelated campaigns do not merge.</p>
+    ${br.length ? br.map(([k, cls]) => `<span class="badge warn" style="margin-right:8px">${esc(k)} &rarr; ${cls.map(esc).join(", ")}</span>`).join("") : "<span class='muted'>None</span>"}
+  `;
+}
+
+// ---------- PART C: CASE FILE ----------
+async function runCase() {
+  const q = document.getElementById("caseInput").value.trim();
+  if (!q) return;
+  CURRENT_CASE_SEED = q;
+  const cf = await api("/api/case?q=" + encodeURIComponent(q));
+  const ok = !!cf.found;
+  document.getElementById("btnPdf").disabled = !ok;
+  document.getElementById("btnJson").disabled = !ok;
+  renderCase(cf);
+}
+
+function downloadCase(fmt) {
+  if (!CURRENT_CASE_SEED) return;
+  window.location.href = `/api/case/${fmt}?q=` + encodeURIComponent(CURRENT_CASE_SEED);
+}
+
+function renderCase(cf) {
+  const el = document.getElementById("caseResults");
+  if (!cf.found) {
+    el.innerHTML = `<div class="alert bad"><strong>Cannot build case file:</strong> ${esc(cf.error || "Seed not found.")}</div>`;
+    return;
+  }
+  el.innerHTML = `
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+        <h2 style="margin:0">${esc(cf.title)}</h2>
+        <span class="badge info">${esc(cf.generated_from)}</span>
+      </div>
+      <p style="font-size:15px;margin:0 0 12px">${esc(cf.summary)}</p>
+      <div class="alert good" style="margin-bottom:0">
+        <strong>Three Actions to Take First:</strong>
+        <ol style="margin:6px 0 0 18px;padding:0">${cf.top_3_actions.map(a => `<li>${esc(a)}</li>`).join("")}</ol>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <div class="card">
+          <h3>Who Should Act on What</h3>
+          ${cf.actions.length ? cf.actions.map(a => `
+            <div style="padding:10px;border:1px solid var(--border);border-radius:8px;margin-bottom:10px;background:var(--panel2)">
+              <div><span class="badge info">P${a.priority}</span> <strong>${esc(a.who)}</strong></div>
+              <div style="margin:4px 0">${esc(a.what)}</div>
+              <div class="mono muted" style="font-size:11px">Targets (${a.targets.length}): ${a.targets.slice(0,8).map(esc).join(", ")}${a.targets.length>8?" ...":""}</div>
+            </div>`).join("") : `<p class="muted">No enforcement actions required.</p>`}
+        </div>
+        <div class="card">
+          <h3>Analytical Limits</h3>
+          <ul style="margin:0 0 0 18px;padding:0">${cf.limits.map(l => `<li class="muted">${esc(l)}</li>`).join("")}</ul>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card">
+          <h3>Chronological Timeline (${cf.timeline.length} events)</h3>
+          <div class="timeline" style="max-height:420px;overflow-y:auto">
+            ${cf.timeline.slice(0, 35).map(t => `
+              <div class="tl-item">
+                <span class="mono muted">${esc(t.date)}</span> &mdash; ${esc(t.event)}
+              </div>`).join("")}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Indicators with Evidence (${cf.indicators.length})</h3>
+      <div style="overflow-x:auto;max-height:360px">
+        <table>
+          <thead><tr><th>Indicator</th><th>Confidence</th><th>Evidence</th></tr></thead>
+          <tbody>
+            ${cf.indicators.map(i => `
+              <tr>
+                <td class="mono">${esc(i.indicator)} ${i.caution ? `<div><span class="badge warn">${esc(i.caution)}</span></div>` : ""}</td>
+                <td class="mono">${i.confidence}</td>
+                <td>${esc(i.evidence)}</td>
+              </tr>`).join("")}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+// ---------- PART D: BUSINESS KUNDLI ----------
+async function loadBusinesses() {
+  const list = await api("/api/businesses");
+  const sel = document.getElementById("bizSelect");
+  list.forEach(b => {
+    const opt = document.createElement("option");
+    opt.value = b.name;
+    opt.textContent = `${b.name} (${b.registry ? b.registry.status : "No registry"})`;
+    sel.appendChild(opt);
+  });
+}
+
+async function runKundli() {
+  const q = document.getElementById("kundliInput").value.trim();
+  if (!q) return;
+  const r = await api("/api/kundli", {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({q})
+  });
+  renderKundli(r);
+}
+
+function renderSingleKundli(rep) {
+  const sc = rep.trust_score ?? rep.score ?? 0;
+  const ringCol = sc >= 70 ? "var(--good)" : sc >= 40 ? "var(--warn)" : "var(--bad)";
+  const vCls = rep.verdict.startsWith("Consistent") ? "good" : rep.verdict.includes("impersonation") || rep.verdict.startsWith("Closed") ? "bad" : "warn";
+  return `
+    <div class="card">
+      <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+        <div class="score-ring" style="border-color:${ringCol};color:${ringCol}">${sc}</div>
+        <div style="flex:1;min-width:240px">
+          <div style="font-size:18px;font-weight:800;margin-bottom:4px">${esc(rep.business)}</div>
+          <div style="margin-bottom:6px"><span class="badge ${vCls}" style="font-size:13px;padding:4px 10px">${esc(rep.verdict)}</span></div>
+          <div class="muted" style="font-size:12px">${esc(rep.basis)}</div>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-2">
+        <div class="card">
+          <h3>Registry, Regulator &amp; Footprint Findings</h3>
+          <table>
+            <thead><tr><th>Field</th><th>Status</th><th>Value / Finding</th><th>Source</th></tr></thead>
+            <tbody>
+              ${rep.findings.map(f => {
+                const stCls = f.status === "Found" ? "info" : f.status === "Not found" ? "bad" : "";
+                return `<tr>
+                  <td><strong>${esc(f.field)}</strong></td>
+                  <td><span class="badge ${stCls}">${esc(f.status)}</span></td>
+                  <td>${f.value ? esc(f.value) : `<span class="muted">&mdash;</span>`}${f.note ? `<div class="muted" style="font-size:11px">${esc(f.note)}</div>` : ""}</td>
+                  <td class="mono muted" style="font-size:11px">${esc(f.source)}</td>
+                </tr>`;
+              }).join("")}
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <h3>Trust Score Breakdown (${sc}/100)</h3>
+          <table>
+            <thead><tr><th>Pts</th><th>Reason</th></tr></thead>
+            <tbody>
+              ${(rep.score_breakdown || []).map(b => `
+                <tr>
+                  <td class="mono" style="font-weight:700;color:${b.points >= 0 ? "var(--good)" : "var(--bad)"}">${b.points >= 0 ? "+" + b.points : b.points}</td>
+                  <td>${esc(b.reason)}</td>
+                </tr>`).join("")}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderKundli(r) {
+  const el = document.getElementById("kundliResults");
+  let top = "";
+  if (r.security_note) {
+    top += `<div class="alert bad"><strong>Prompt-Injection Defense Triggered:</strong> ${esc(r.security_note)}</div>`;
+  }
+  if (r.resolution_notes && r.resolution_notes.length) {
+    top += `<div class="alert">${r.resolution_notes.map(esc).join("<br>")}</div>`;
+  }
+  if (r.entities) {
+    top += `<div class="alert warn"><strong>${esc(r.verdict)}</strong><br>${esc(r.discriminators)}</div>`;
+    el.innerHTML = top + r.entities.map(renderSingleKundli).join("");
+  } else if (!r.findings || !r.findings.length) {
+    el.innerHTML = top + `<div class="alert warn"><strong>${esc(r.verdict)}</strong><br>${esc(r.note || "")}</div>`;
+  } else {
+    el.innerHTML = top + renderSingleKundli(r);
+  }
+}
+
+// ---------- EVALUATOR ----------
+async function loadEval() {
+  const ev = await api("/api/evaluate");
+  const rows = Object.entries(ev.per_campaign).map(([c, v]) => `
+    <tr>
+      <td><span class="badge info">${esc(c)}</span> &rarr; <strong>${esc(v.cluster)}</strong></td>
+      <td class="mono">${v.recovered_in_one_cluster}</td>
+      <td class="mono">${v.purity}</td>
+    </tr>`).join("");
+  const kRows = Object.entries(ev.kundli || {}).map(([m, ok]) =>
+    `<span class="badge ${ok ? "good" : "bad"}" style="margin-right:6px">${esc(m)}: ${ok ? "PASS" : "FAIL"}</span>`
+  ).join("");
+  document.getElementById("evalResults").innerHTML = `
+    <div class="kpis">
+      <div class="kpi"><div class="lbl">B-Cubed F1</div><div class="val" style="color:var(--good)">${ev.b3_f1}</div></div>
+      <div class="kpi"><div class="lbl">B-Cubed Precision</div><div class="val">${ev.b3_precision}</div></div>
+      <div class="kpi"><div class="lbl">B-Cubed Recall</div><div class="val">${ev.b3_recall}</div></div>
+      <div class="kpi"><div class="lbl">Decoys Isolated</div><div class="val" style="color:var(--good)">${ev.decoys_total - ev.decoys_wrongly_pulled_into_a_campaign} / ${ev.decoys_total}</div></div>
+      <div class="kpi"><div class="lbl">Scored Indicators</div><div class="val">${ev.indicators}</div></div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <div class="card">
+          <h3>Per-Campaign Recovery</h3>
+          <table><thead><tr><th>Campaign &rarr; Cluster</th><th>Recovered</th><th>Purity</th></tr></thead><tbody>${rows}</tbody></table>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <h3>Business Kundli Test Suite</h3>
+          <div>${kRows}</div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+init();
+</script>
+</body>
+</html>

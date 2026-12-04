@@ -104,13 +104,13 @@
  },
  "M2": {
   "verdict": "Unverified (ambiguous name: 2 entities share it)",
-  "score": 40,
+  "score": 25,
   "entities": [
    {
     "business": "Apex Wealth Advisors Pvt Ltd",
     "verdict": "Unverified (ambiguous name)",
-    "trust_score": 40,
-    "score": 40,
+    "trust_score": 25,
+    "score": 25,
     "score_breakdown": [
      {
       "points": 30,
@@ -119,10 +119,6 @@
      {
       "points": 15,
       "reason": "GST Active"
-     },
-     {
-      "points": 15,
-      "reason": "no scam-graph link found for channels checked"
      },
      {
       "points": -10,
@@ -167,7 +163,7 @@
       "status": "Not checked",
       "value": null,
       "source": "-",
-      "note": "message contained no domain/UPI/phone"
+      "note": "message contained no domain/UPI/phone/Telegram handle"
      },
      {
       "field": "Domain age / WHOIS",
@@ -189,8 +185,8 @@
    {
     "business": "Apex Wealth Advisors LLP",
     "verdict": "Unverified (ambiguous name)",
-    "trust_score": 40,
-    "score": 40,
+    "trust_score": 25,
+    "score": 25,
     "score_breakdown": [
      {
       "points": 30,
@@ -199,10 +195,6 @@
      {
       "points": 15,
       "reason": "GST Active"
-     },
-     {
-      "points": 15,
-      "reason": "no scam-graph link found for channels checked"
      },
      {
       "points": -10,
@@ -247,7 +239,7 @@
       "status": "Not checked",
       "value": null,
       "source": "-",
-      "note": "message contained no domain/UPI/phone"
+      "note": "message contained no domain/UPI/phone/Telegram handle"
      },
      {
       "field": "Domain age / WHOIS",
@@ -358,7 +350,7 @@
    },
    {
     "points": 15,
-    "reason": "no scam-graph link found for channels checked"
+    "reason": "all channels checked and none linked to a scam cluster"
    }
   ],
   "findings": [
@@ -436,7 +428,7 @@
    },
    {
     "points": 15,
-    "reason": "no scam-graph link found for channels checked"
+    "reason": "all channels checked and none linked to a scam cluster"
    }
   ],
   "findings": [

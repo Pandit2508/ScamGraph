@@ -1,0 +1,531 @@
+{
+ "found": true,
+ "title": "Case file: fake e-challan operation (CL-01)",
+ "seed": "challanpay-now557.example",
+ "generated_from": "synthetic world (all data fictional)",
+ "cluster": "CL-01",
+ "summary": "This looks like one operation running a 'fake e-challan' scam that imitates Parivahan e-Challan. Between 2026-10-05 and 2026-11-04 it used 20 look-alike web addresses, each alive for only ~4.2 days (about 4.7 new ones a week), but it kept re-using the same tracking code (UA-13194279-1, UA-96400690-1), certificate and phishing kit. Victims were told to pay 4 UPI IDs, contact 3 phone numbers and 2 Telegram channels. Mean link confidence 0.96. These are links between infrastructure, not findings about any person; each row below shows its evidence. Treat as 'likely same operation' pending verification.",
+ "top_3_actions": [
+  "Banks / UPI PSPs (via NPCI nodal contacts): Review and, under lawful process, restrict 4 UPI collection IDs; trace settlement accounts.",
+  "Registrars and hosting providers: Suspend 3 still-live domains (last seen within 3 days of 2026-11-04) and review 5 dedicated servers.",
+  "Telecom operators / DoT: Verify and act on 3 numbers used on the scam pages and cash-out."
+ ],
+ "profile": {
+  "id": "CL-01",
+  "theme": "fake e-challan",
+  "brands": [
+   "Parivahan e-Challan"
+  ],
+  "records": 24,
+  "domains": 20,
+  "active_window": [
+   "2026-10-05",
+   "2026-11-04"
+  ],
+  "avg_domain_life_days": 4.2,
+  "new_domains_per_week": 4.7,
+  "top_fingerprints": [
+   {
+    "kind": "kit",
+    "value": "kit:b80e25a2d84b2d8d",
+    "seen_in": 14,
+    "note": ""
+   },
+   {
+    "kind": "cert",
+    "value": "cert:0b8ece5fae0a412eecb7c459",
+    "seen_in": 10,
+    "note": ""
+   },
+   {
+    "kind": "tracker",
+    "value": "UA-13194279-1",
+    "seen_in": 9,
+    "note": ""
+   },
+   {
+    "kind": "tracker",
+    "value": "UA-96400690-1",
+    "seen_in": 9,
+    "note": ""
+   },
+   {
+    "kind": "cert",
+    "value": "cert:8ec0f0b2ff031dd4f1c9577c",
+    "seen_in": 8,
+    "note": ""
+   },
+   {
+    "kind": "telegram",
+    "value": "tg:@challanpay_228",
+    "seen_in": 6,
+    "note": ""
+   }
+  ],
+  "upi": [
+   "collect.7920@exampleupi",
+   "collect.8303@testbank",
+   "fine.5872@demopay",
+   "pay.215@testbank"
+  ],
+  "phones": [
+   "+91 90000 19086",
+   "+91 90000 64664",
+   "+91 90000 90934"
+  ],
+  "telegram": [
+   "tg:@challanpay_228",
+   "tg:@challanpay_462"
+  ],
+  "link_confidence_mean": 0.96
+ },
+ "indicators": [
+  {
+   "indicator": "domain:challanpay-now557.example",
+   "confidence": 1.0,
+   "evidence": "the seed itself"
+  },
+  {
+   "indicator": "domain:vahanfine-help599.example",
+   "confidence": 0.98,
+   "evidence": "challanpay-now557.example -> vahanfine-help599.example: same UPI collection ID collect.8303@testbank (w=0.95); same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85) => link 1.00 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:challanpay-gov371.example",
+   "confidence": 0.97,
+   "evidence": "challanpay-now557.example -> challanpay-gov371.example: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:echallan-app627.example",
+   "confidence": 0.97,
+   "evidence": "challanpay-now557.example -> echallan-app627.example: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:echallan-help229.example",
+   "confidence": 0.97,
+   "evidence": "challanpay-now557.example -> echallan-help229.example: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:rto-dues-app520.example",
+   "confidence": 0.97,
+   "evidence": "challanpay-now557.example -> rto-dues-app520.example: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:rto-dues-now325.example",
+   "confidence": 0.97,
+   "evidence": "challanpay-now557.example -> rto-dues-now325.example: same UPI collection ID collect.8303@testbank (w=0.95); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:rto-dues-pay263.example",
+   "confidence": 0.97,
+   "evidence": "challanpay-now557.example -> rto-dues-pay263.example: same UPI collection ID collect.8303@testbank (w=0.95); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:trafficfine-app653.example",
+   "confidence": 0.97,
+   "evidence": "challanpay-now557.example -> trafficfine-app653.example: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:trafficfine-help469.example",
+   "confidence": 0.97,
+   "evidence": "challanpay-now557.example -> trafficfine-help469.example: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:challanpay-gov138.example",
+   "confidence": 0.95,
+   "evidence": "echallan-help229.example -> challanpay-gov138.example: same tracking/analytics ID UA-96400690-1 (w=0.90); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c (w=0.85); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60) => link 0.99 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:rto-dues-app229.example",
+   "confidence": 0.95,
+   "evidence": "echallan-help229.example -> rto-dues-app229.example: same tracking/analytics ID UA-96400690-1 (w=0.90); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c (w=0.85); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60) => link 0.99 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:rto-dues-gov805.example",
+   "confidence": 0.95,
+   "evidence": "echallan-help229.example -> rto-dues-gov805.example: same tracking/analytics ID UA-96400690-1 (w=0.90); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c (w=0.85); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60) => link 0.99 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:rto-dues-now797.example",
+   "confidence": 0.95,
+   "evidence": "echallan-help229.example -> rto-dues-now797.example: same tracking/analytics ID UA-96400690-1 (w=0.90); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c (w=0.85); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60) => link 0.99 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:trafficfine-app905.example",
+   "confidence": 0.95,
+   "evidence": "echallan-help229.example -> trafficfine-app905.example: same tracking/analytics ID UA-96400690-1 (w=0.90); same phone number +91 90000 64664 (w=0.90); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:trafficfine-in498.example",
+   "confidence": 0.95,
+   "evidence": "echallan-help229.example -> trafficfine-in498.example: same tracking/analytics ID UA-96400690-1 (w=0.90); same phone number +91 90000 64664 (w=0.90); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c (w=0.85) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:vahanfine-now191.example",
+   "confidence": 0.95,
+   "evidence": "rto-dues-now325.example -> vahanfine-now191.example: same Telegram channel tg:@challanpay_228 (w=0.90); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60); same nameserver ns1.fastdns.example (w=0.05) => link 0.96 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:vahanfine-now342.example",
+   "confidence": 0.95,
+   "evidence": "echallan-help229.example -> vahanfine-now342.example: same tracking/analytics ID UA-96400690-1 (w=0.90); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c (w=0.85); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "upi:collect.7920@exampleupi",
+   "confidence": 0.95,
+   "evidence": "upi used by trafficfine-in498.example, which is linked to the seed by: same tracking/analytics ID UA-96400690-1 (w=0.90); same phone number +91 90000 64664 (w=0.90); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c (w=0.85) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "upi:collect.8303@testbank",
+   "confidence": 0.95,
+   "evidence": "upi used by challanpay-now557.example, whose record contains the seed domain challanpay-now557.example [0 hops]"
+  },
+  {
+   "indicator": "upi:fine.5872@demopay",
+   "confidence": 0.95,
+   "evidence": "upi used by trafficfine-app905.example, which is linked to the seed by: same tracking/analytics ID UA-96400690-1 (w=0.90); same phone number +91 90000 64664 (w=0.90); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60) => link 1.00 [2 hops from seed]"
+  },
+  {
+   "indicator": "upi:pay.215@testbank",
+   "confidence": 0.95,
+   "evidence": "upi used by rto-dues-app520.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "domain:echallan-gov911.example",
+   "confidence": 0.94,
+   "evidence": "echallan-app627.example -> echallan-gov911.example: same tracking/analytics ID UA-13194279-1 (w=0.90); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60); same nameserver ns1.fastdns.example (w=0.05) => link 0.96 [2 hops from seed]"
+  },
+  {
+   "indicator": "domain:vahanfine-pay402.example",
+   "confidence": 0.93,
+   "evidence": "challanpay-gov138.example -> vahanfine-pay402.example: same UPI collection ID collect.7920@exampleupi (w=0.95); same tracking/analytics ID UA-96400690-1 (w=0.90); same nameserver ns1.fastdns.example (w=0.05) => link 1.00 [3 hops from seed]"
+  },
+  {
+   "indicator": "phone:+91 90000 19086",
+   "confidence": 0.9,
+   "evidence": "phone used by cash-out record R0020, which is linked to the seed by: same UPI collection ID collect.8303@testbank (w=0.95) => link 0.95 [1 hop from seed]"
+  },
+  {
+   "indicator": "phone:+91 90000 64664",
+   "confidence": 0.9,
+   "evidence": "phone used by rto-dues-app520.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "phone:+91 90000 90934",
+   "confidence": 0.9,
+   "evidence": "phone used by echallan-gov911.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1 (w=0.90); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60); same nameserver ns1.fastdns.example (w=0.05) => link 0.96 [2 hops from seed]"
+  },
+  {
+   "indicator": "telegram:tg:@challanpay_228",
+   "confidence": 0.9,
+   "evidence": "telegram used by echallan-gov911.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1 (w=0.90); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60); same nameserver ns1.fastdns.example (w=0.05) => link 0.96 [2 hops from seed]"
+  },
+  {
+   "indicator": "telegram:tg:@challanpay_462",
+   "confidence": 0.9,
+   "evidence": "telegram used by vahanfine-help599.example, which is linked to the seed by: same UPI collection ID collect.8303@testbank (w=0.95); same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85) => link 1.00 [1 hop from seed]"
+  },
+  {
+   "indicator": "tracker:UA-13194279-1",
+   "confidence": 0.9,
+   "evidence": "tracker used by challanpay-now557.example, whose record contains the seed domain challanpay-now557.example [0 hops]"
+  },
+  {
+   "indicator": "tracker:UA-96400690-1",
+   "confidence": 0.9,
+   "evidence": "tracker used by echallan-help229.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "cert:cert:0b8ece5fae0a412eecb7c459",
+   "confidence": 0.85,
+   "evidence": "cert used by challanpay-now557.example, whose record contains the seed domain challanpay-now557.example [0 hops]"
+  },
+  {
+   "indicator": "cert:cert:8ec0f0b2ff031dd4f1c9577c",
+   "confidence": 0.85,
+   "evidence": "cert used by echallan-help229.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "kit:kit:b80e25a2d84b2d8d",
+   "confidence": 0.6,
+   "evidence": "kit used by echallan-gov911.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1 (w=0.90); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60); same nameserver ns1.fastdns.example (w=0.05) => link 0.96 [2 hops from seed]"
+  },
+  {
+   "indicator": "ip:192.0.2.210",
+   "confidence": 0.5,
+   "evidence": "ip used by challanpay-gov371.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "ip:192.0.2.85",
+   "confidence": 0.5,
+   "evidence": "ip used by challanpay-gov138.example, which is linked to the seed by: same tracking/analytics ID UA-96400690-1 (w=0.90); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c (w=0.85); same phishing-kit file hash kit:b80e25a2d84b2d8d (w=0.60) => link 0.99 [2 hops from seed]"
+  },
+  {
+   "indicator": "ip:192.0.2.9",
+   "confidence": 0.5,
+   "evidence": "ip used by rto-dues-app520.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  },
+  {
+   "indicator": "ip:198.51.100.113",
+   "confidence": 0.5,
+   "evidence": "ip used by vahanfine-pay402.example, which is linked to the seed by: same UPI collection ID collect.7920@exampleupi (w=0.95); same tracking/analytics ID UA-96400690-1 (w=0.90); same nameserver ns1.fastdns.example (w=0.05) => link 1.00 [3 hops from seed]"
+  },
+  {
+   "indicator": "ip:203.0.113.5",
+   "confidence": 0.5,
+   "evidence": "ip used by trafficfine-help469.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1 (w=0.90); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 (w=0.85); same nameserver ns1.fastdns.example (w=0.05) => link 0.99 [1 hop from seed]"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-05",
+   "event": "New tracking/analytics ID first appears: UA-13194279-1"
+  },
+  {
+   "date": "2026-10-05",
+   "event": "New TLS certificate fingerprint first appears: cert:0b8ece5fae0a412ee"
+  },
+  {
+   "date": "2026-10-05",
+   "event": "New UPI collection ID first appears: collect.8303@testbank"
+  },
+  {
+   "date": "2026-10-05",
+   "event": "Domain challanpay-now557.example appears, server 203.0.113.250, tracker UA-13194279-1, cert cert:0b8ece5fa..."
+  },
+  {
+   "date": "2026-10-07",
+   "event": "New UPI collection ID first appears: pay.215@testbank"
+  },
+  {
+   "date": "2026-10-07",
+   "event": "Domain vahanfine-help599.example appears, server 192.0.2.210, tracker UA-13194279-1, cert cert:0b8ece5fa..."
+  },
+  {
+   "date": "2026-10-07",
+   "event": "Domain rto-dues-app520.example appears, server 192.0.2.9, tracker UA-13194279-1, cert cert:0b8ece5fa..."
+  },
+  {
+   "date": "2026-10-07",
+   "event": "UPI collect.8303@testbank seen collecting; linked phone +91 90000 19086"
+  },
+  {
+   "date": "2026-10-09",
+   "event": "Domain rto-dues-pay263.example appears, server 192.0.2.210, tracker GTM-COMMON99, cert cert:0b8ece5fa..."
+  },
+  {
+   "date": "2026-10-11",
+   "event": "Domain trafficfine-app653.example appears, server 203.0.113.5, tracker UA-13194279-1, cert cert:0b8ece5fa..."
+  },
+  {
+   "date": "2026-10-12",
+   "event": "UPI pay.215@testbank seen collecting; linked phone +91 90000 64664"
+  },
+  {
+   "date": "2026-10-13",
+   "event": "Domain rto-dues-now325.example appears, server 192.0.2.250, cert cert:0b8ece5fa..."
+  },
+  {
+   "date": "2026-10-13",
+   "event": "Domain challanpay-gov371.example appears, server 192.0.2.210, tracker UA-13194279-1, cert cert:0b8ece5fa..."
+  },
+  {
+   "date": "2026-10-15",
+   "event": "Domain echallan-gov911.example appears, server 203.0.113.250, tracker UA-13194279-1"
+  },
+  {
+   "date": "2026-10-17",
+   "event": "New UPI collection ID first appears: collect.7920@exampleup"
+  },
+  {
+   "date": "2026-10-17",
+   "event": "Domain echallan-app627.example appears, server 192.0.2.210, tracker UA-13194279-1, cert cert:0b8ece5fa..."
+  },
+  {
+   "date": "2026-10-17",
+   "event": "Domain trafficfine-help469.example appears, server 203.0.113.5, tracker UA-13194279-1, cert cert:0b8ece5fa..."
+  },
+  {
+   "date": "2026-10-17",
+   "event": "UPI collect.7920@exampleupi seen collecting; linked phone +91 90000 90934"
+  },
+  {
+   "date": "2026-10-19",
+   "event": "New tracking/analytics ID first appears: UA-96400690-1"
+  },
+  {
+   "date": "2026-10-19",
+   "event": "New TLS certificate fingerprint first appears: cert:8ec0f0b2ff031dd4f"
+  },
+  {
+   "date": "2026-10-19",
+   "event": "Domain echallan-help229.example appears, server 203.0.113.5, tracker UA-13194279-1, cert cert:0b8ece5fa..."
+  },
+  {
+   "date": "2026-10-21",
+   "event": "New UPI collection ID first appears: fine.5872@demopay"
+  },
+  {
+   "date": "2026-10-21",
+   "event": "Domain challanpay-gov138.example appears, server 192.0.2.85, tracker UA-96400690-1, cert cert:8ec0f0b2f..."
+  },
+  {
+   "date": "2026-10-21",
+   "event": "Domain rto-dues-gov805.example appears, server 198.51.100.113, tracker UA-96400690-1, cert cert:8ec0f0b2f..."
+  },
+  {
+   "date": "2026-10-22",
+   "event": "UPI fine.5872@demopay seen collecting; linked phone +91 90000 19086"
+  },
+  {
+   "date": "2026-10-24",
+   "event": "Domain vahanfine-now191.example appears, server 192.0.2.250, cert cert:8ec0f0b2f..."
+  },
+  {
+   "date": "2026-10-25",
+   "event": "Domain trafficfine-in498.example appears, server 203.0.113.250, tracker UA-96400690-1, cert cert:8ec0f0b2f..."
+  },
+  {
+   "date": "2026-10-27",
+   "event": "Domain vahanfine-pay402.example appears, server 198.51.100.113, tracker UA-96400690-1"
+  },
+  {
+   "date": "2026-10-27",
+   "event": "Domain vahanfine-now342.example appears, server 203.0.113.5, tracker UA-96400690-1, cert cert:8ec0f0b2f..."
+  },
+  {
+   "date": "2026-10-29",
+   "event": "Domain trafficfine-app905.example appears, server 192.0.2.9, tracker UA-96400690-1"
+  },
+  {
+   "date": "2026-10-30",
+   "event": "Domain rto-dues-now797.example appears, server 198.51.100.250, tracker UA-96400690-1, cert cert:8ec0f0b2f..."
+  },
+  {
+   "date": "2026-10-31",
+   "event": "Domain rto-dues-app229.example appears, server 198.51.100.250, tracker UA-96400690-1, cert cert:8ec0f0b2f..."
+  }
+ ],
+ "actions": [
+  {
+   "priority": 1,
+   "who": "Banks / UPI PSPs (via NPCI nodal contacts)",
+   "what": "Review and, under lawful process, restrict 4 UPI collection IDs; trace settlement accounts.",
+   "targets": [
+    "collect.7920@exampleupi",
+    "collect.8303@testbank",
+    "fine.5872@demopay",
+    "pay.215@testbank"
+   ]
+  },
+  {
+   "priority": 2,
+   "who": "Registrars and hosting providers",
+   "what": "Suspend 3 still-live domains (last seen within 3 days of 2026-11-04) and review 5 dedicated servers.",
+   "targets": [
+    "rto-dues-app229.example",
+    "rto-dues-now797.example",
+    "trafficfine-app905.example",
+    "192.0.2.210",
+    "192.0.2.85",
+    "192.0.2.9",
+    "198.51.100.113",
+    "203.0.113.5"
+   ]
+  },
+  {
+   "priority": 3,
+   "who": "Telecom operators / DoT",
+   "what": "Verify and act on 3 numbers used on the scam pages and cash-out.",
+   "targets": [
+    "+91 90000 19086",
+    "+91 90000 64664",
+    "+91 90000 90934"
+   ]
+  },
+  {
+   "priority": 4,
+   "who": "Messaging platform trust & safety",
+   "what": "Report channels used to recruit/pay victims.",
+   "targets": [
+    "tg:@challanpay_228",
+    "tg:@challanpay_462"
+   ]
+  },
+  {
+   "priority": 5,
+   "who": "Certificate authority + CERT-In/I4C coordination",
+   "what": "Share fingerprints (cert, kit hash, tracker IDs) so new domains can be caught on arrival.",
+   "targets": [
+    "cert:0b8ece5fae0a412eecb7c459",
+    "cert:8ec0f0b2ff031dd4f1c9577c",
+    "kit:b80e25a2d84b2d8d",
+    "UA-13194279-1",
+    "UA-96400690-1"
+   ]
+  }
+ ],
+ "not_followed_weak_clues": [
+  {
+   "kind": "ns",
+   "value": "ns1.fastdns.example",
+   "shared_by_records": 126,
+   "weight": 0.05,
+   "not_followed": "shared by 126 records; following it would pull in up to 125 possibly unrelated records"
+  },
+  {
+   "kind": "registrar",
+   "value": "RegistrarOne",
+   "shared_by_records": 74,
+   "weight": 0.02,
+   "not_followed": "shared by 74 records; following it would pull in up to 73 possibly unrelated records"
+  },
+  {
+   "kind": "registrar",
+   "value": "DomainBazaar",
+   "shared_by_records": 70,
+   "weight": 0.02,
+   "not_followed": "shared by 70 records; following it would pull in up to 69 possibly unrelated records"
+  },
+  {
+   "kind": "registrar",
+   "value": "NameHaven Ltd",
+   "shared_by_records": 54,
+   "weight": 0.02,
+   "not_followed": "shared by 54 records; following it would pull in up to 53 possibly unrelated records"
+  },
+  {
+   "kind": "tracker",
+   "value": "GTM-COMMON99",
+   "shared_by_records": 36,
+   "weight": 0.03,
+   "not_followed": "shared by 36 records; following it would pull in up to 35 possibly unrelated records"
+  },
+  {
+   "kind": "ip",
+   "value": "192.0.2.250",
+   "shared_by_records": 36,
+   "weight": 0.03,
+   "not_followed": "shared by 36 records; following it would pull in up to 35 possibly unrelated records"
+  },
+  {
+   "kind": "ip",
+   "value": "198.51.100.250",
+   "shared_by_records": 35,
+   "weight": 0.03,
+   "not_followed": "shared by 35 records; following it would pull in up to 34 possibly unrelated records"
+  },
+  {
+   "kind": "ip",
+   "value": "203.0.113.250",
+   "shared_by_records": 31,
+   "weight": 0.03,
+   "not_followed": "shared by 31 records; following it would pull in up to 30 possibly unrelated records"
+  }
+ ],
+ "limits": [
+  "Links are probabilistic; confidences are shown per indicator.",
+  "Infrastructure only - no individuals are identified or profiled.",
+  "Shared-kit and shared-hosting overlaps were deliberately not used as proof."
+ ]
+}

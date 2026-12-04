@@ -1,0 +1,219 @@
+%PDF-1.4
+1 0 obj
+<</Type/Catalog/Pages 2 0 R>>
+endobj
+2 0 obj
+<</Type/Pages/Count 3/Kids[5 0 R 7 0 R 9 0 R]>>
+endobj
+3 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>
+endobj
+4 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold>>
+endobj
+5 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents 6 0 R>>
+endobj
+6 0 obj
+<</Length 6148>>stream
+BT /F2 16 Tf 40 795 Td (Case file: fake e-challan operation \(CL-01\)) Tj ET
+0.75 w 40 777 m 555 777 l S
+BT /F1 8 Tf 40 771 Td () Tj ET
+BT /F2 11 Tf 40 759 Td (SUMMARY) Tj ET
+0.75 w 40 746 m 555 746 l S
+BT /F1 10 Tf 40 740 Td (This looks like one operation running a 'fake e-challan' scam that imitates Parivahan e-Challan.) Tj ET
+BT /F1 10 Tf 40 726 Td (Between 2026-10-05 and 2026-11-04 it used 20 look-alike web addresses, each alive for only ~4.2) Tj ET
+BT /F1 10 Tf 40 712 Td (days \(about 4.7 new ones a week\), but it kept re-using the same tracking code \(UA-13194279-1,) Tj ET
+BT /F1 10 Tf 40 698 Td (UA-96400690-1\), certificate and phishing kit. Victims were told to pay 4 UPI IDs, contact 3) Tj ET
+BT /F1 10 Tf 40 684 Td (phone numbers and 2 Telegram channels. Mean link confidence 0.96. These are links between) Tj ET
+BT /F1 10 Tf 40 670 Td (infrastructure, not findings about any person; each row below shows its evidence. Treat as) Tj ET
+BT /F1 10 Tf 40 656 Td ('likely same operation' pending verification.) Tj ET
+BT /F1 8 Tf 40 642 Td () Tj ET
+BT /F2 11 Tf 40 630 Td (THREE ACTIONS TO TAKE FIRST) Tj ET
+0.75 w 40 617 m 555 617 l S
+BT /F1 10 Tf 40 611 Td (1. Banks / UPI PSPs \(via NPCI nodal contacts\): Review and, under lawful process, restrict 4 UPI) Tj ET
+BT /F1 10 Tf 40 597 Td (collection IDs; trace settlement accounts.) Tj ET
+BT /F1 10 Tf 40 583 Td (2. Registrars and hosting providers: Suspend 3 still-live domains \(last seen within 3 days of) Tj ET
+BT /F1 10 Tf 40 569 Td (2026-11-04\) and review 5 dedicated servers.) Tj ET
+BT /F1 10 Tf 40 555 Td (3. Telecom operators / DoT: Verify and act on 3 numbers used on the scam pages and cash-out.) Tj ET
+BT /F1 8 Tf 40 541 Td () Tj ET
+BT /F2 11 Tf 40 529 Td (WHO SHOULD ACT ON WHAT) Tj ET
+0.75 w 40 516 m 555 516 l S
+BT /F2 10 Tf 40 510 Td ([1] Banks / UPI PSPs \(via NPCI nodal contacts\)) Tj ET
+BT /F1 9 Tf 40 496 Td (Review and, under lawful process, restrict 4 UPI collection IDs; trace settlement accounts.) Tj ET
+BT /F1 8 Tf 40 483 Td (Targets: collect.7920@exampleupi, collect.8303@testbank, fine.5872@demopay, pay.215@testbank) Tj ET
+BT /F2 10 Tf 40 471 Td ([2] Registrars and hosting providers) Tj ET
+BT /F1 9 Tf 40 457 Td (Suspend 3 still-live domains \(last seen within 3 days of 2026-11-04\) and review 5 dedicated servers.) Tj ET
+BT /F1 8 Tf 40 444 Td (Targets: rto-dues-app229.example, rto-dues-now797.example, trafficfine-app905.example, 192.0.2.210, 192.0.2.85,) Tj ET
+BT /F1 8 Tf 40 432 Td (192.0.2.9, 198.51.100.113, 203.0.113.5) Tj ET
+BT /F2 10 Tf 40 420 Td ([3] Telecom operators / DoT) Tj ET
+BT /F1 9 Tf 40 406 Td (Verify and act on 3 numbers used on the scam pages and cash-out.) Tj ET
+BT /F1 8 Tf 40 393 Td (Targets: +91 90000 19086, +91 90000 64664, +91 90000 90934) Tj ET
+BT /F2 10 Tf 40 381 Td ([4] Messaging platform trust & safety) Tj ET
+BT /F1 9 Tf 40 367 Td (Report channels used to recruit/pay victims.) Tj ET
+BT /F1 8 Tf 40 354 Td (Targets: tg:@challanpay_228, tg:@challanpay_462) Tj ET
+BT /F2 10 Tf 40 342 Td ([5] Certificate authority + CERT-In/I4C coordination) Tj ET
+BT /F1 9 Tf 40 328 Td (Share fingerprints \(cert, kit hash, tracker IDs\) so new domains can be caught on arrival.) Tj ET
+BT /F1 8 Tf 40 315 Td (Targets: cert:0b8ece5fae0a412eecb7c459, cert:8ec0f0b2ff031dd4f1c9577c, kit:b80e25a2d84b2d8d, UA-13194279-1,) Tj ET
+BT /F1 8 Tf 40 303 Td (UA-96400690-1) Tj ET
+BT /F1 8 Tf 40 291 Td () Tj ET
+BT /F2 11 Tf 40 279 Td (INDICATORS WITH EVIDENCE \(confidence\)) Tj ET
+0.75 w 40 266 m 555 266 l S
+BT /F1 7 Tf 40 260 Td (domain:challanpay-now557.example [1.0] - the seed itself) Tj ET
+BT /F1 7 Tf 40 249 Td (domain:vahanfine-help599.example [0.98] - challanpay-now557.example -> vahanfine-help599.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 238 Td (collect.8303@testbank \(w=0.95\); same tracking/analytics ID UA-13194279-1 \(w=0.90\); same TLS) Tj ET
+BT /F1 7 Tf 40 227 Td (domain:challanpay-gov371.example [0.97] - challanpay-now557.example -> challanpay-gov371.example: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 216 Td (UA-13194279-1 \(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459) Tj ET
+BT /F1 7 Tf 40 205 Td (domain:echallan-app627.example [0.97] - challanpay-now557.example -> echallan-app627.example: same tracking/analytics ID UA-13194279-1) Tj ET
+BT /F1 7 Tf 40 194 Td (\(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 \(w) Tj ET
+BT /F1 7 Tf 40 183 Td (domain:echallan-help229.example [0.97] - challanpay-now557.example -> echallan-help229.example: same tracking/analytics ID UA-13194279-1) Tj ET
+BT /F1 7 Tf 40 172 Td (\(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 \() Tj ET
+BT /F1 7 Tf 40 161 Td (domain:rto-dues-app520.example [0.97] - challanpay-now557.example -> rto-dues-app520.example: same tracking/analytics ID UA-13194279-1) Tj ET
+BT /F1 7 Tf 40 150 Td (\(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459 \(w) Tj ET
+BT /F1 7 Tf 40 139 Td (domain:rto-dues-now325.example [0.97] - challanpay-now557.example -> rto-dues-now325.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 128 Td (collect.8303@testbank \(w=0.95\); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c45) Tj ET
+BT /F1 7 Tf 40 117 Td (domain:rto-dues-pay263.example [0.97] - challanpay-now557.example -> rto-dues-pay263.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 106 Td (collect.8303@testbank \(w=0.95\); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c45) Tj ET
+BT /F1 7 Tf 40 95 Td (domain:trafficfine-app653.example [0.97] - challanpay-now557.example -> trafficfine-app653.example: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 84 Td (UA-13194279-1 \(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c459) Tj ET
+BT /F1 7 Tf 40 73 Td (domain:trafficfine-help469.example [0.97] - challanpay-now557.example -> trafficfine-help469.example: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 62 Td (UA-13194279-1 \(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fae0a412eecb7c45) Tj ET
+BT /F1 8 Tf 40 28 Td (Scam Graph Case File - Synthetic World - Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents 8 0 R>>
+endobj
+8 0 obj
+<</Length 8351>>stream
+BT /F1 7 Tf 40 795 Td (domain:challanpay-gov138.example [0.95] - echallan-help229.example -> challanpay-gov138.example: same tracking/analytics ID UA-96400690-1) Tj ET
+BT /F1 7 Tf 40 784 Td (\(w=0.90\); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c \() Tj ET
+BT /F1 7 Tf 40 773 Td (domain:rto-dues-app229.example [0.95] - echallan-help229.example -> rto-dues-app229.example: same tracking/analytics ID UA-96400690-1) Tj ET
+BT /F1 7 Tf 40 762 Td (\(w=0.90\); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c \(w=) Tj ET
+BT /F1 7 Tf 40 751 Td (domain:rto-dues-gov805.example [0.95] - echallan-help229.example -> rto-dues-gov805.example: same tracking/analytics ID UA-96400690-1) Tj ET
+BT /F1 7 Tf 40 740 Td (\(w=0.90\); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c \(w=) Tj ET
+BT /F1 7 Tf 40 729 Td (domain:rto-dues-now797.example [0.95] - echallan-help229.example -> rto-dues-now797.example: same tracking/analytics ID UA-96400690-1) Tj ET
+BT /F1 7 Tf 40 718 Td (\(w=0.90\); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c \(w=) Tj ET
+BT /F1 7 Tf 40 707 Td (domain:trafficfine-app905.example [0.95] - echallan-help229.example -> trafficfine-app905.example: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 696 Td (UA-96400690-1 \(w=0.90\); same phone number +91 90000 64664 \(w=0.90\); same phishing-kit f) Tj ET
+BT /F1 7 Tf 40 685 Td (domain:trafficfine-in498.example [0.95] - echallan-help229.example -> trafficfine-in498.example: same tracking/analytics ID UA-96400690-1) Tj ET
+BT /F1 7 Tf 40 674 Td (\(w=0.90\); same phone number +91 90000 64664 \(w=0.90\); same TLS certificate) Tj ET
+BT /F1 7 Tf 40 663 Td (domain:vahanfine-now191.example [0.95] - rto-dues-now325.example -> vahanfine-now191.example: same Telegram channel tg:@challanpay_228) Tj ET
+BT /F1 7 Tf 40 652 Td (\(w=0.90\); same phishing-kit file hash kit:b80e25a2d84b2d8d \(w=0.60\); same na) Tj ET
+BT /F1 7 Tf 40 641 Td (domain:vahanfine-now342.example [0.95] - echallan-help229.example -> vahanfine-now342.example: same tracking/analytics ID UA-96400690-1) Tj ET
+BT /F1 7 Tf 40 630 Td (\(w=0.90\); same TLS certificate fingerprint cert:8ec0f0b2ff031dd4f1c9577c \(w) Tj ET
+BT /F1 7 Tf 40 619 Td (upi:collect.7920@exampleupi [0.95] - upi used by trafficfine-in498.example, which is linked to the seed by: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 608 Td (UA-96400690-1 \(w=0.90\); same phone number +91 90000 64664 \(w=0.90\); same) Tj ET
+BT /F1 7 Tf 40 597 Td (upi:collect.8303@testbank [0.95] - upi used by challanpay-now557.example, whose record contains the seed domain challanpay-now557.example) Tj ET
+BT /F1 7 Tf 40 586 Td ([0 hops]) Tj ET
+BT /F1 7 Tf 40 575 Td (upi:fine.5872@demopay [0.95] - upi used by trafficfine-app905.example, which is linked to the seed by: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 564 Td (UA-96400690-1 \(w=0.90\); same phone number +91 90000 64664 \(w=0.90\); sam) Tj ET
+BT /F1 7 Tf 40 553 Td (upi:pay.215@testbank [0.95] - upi used by rto-dues-app520.example, which is linked to the seed by: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 542 Td (UA-13194279-1 \(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fae0a) Tj ET
+BT /F1 7 Tf 40 531 Td (domain:echallan-gov911.example [0.94] - echallan-app627.example -> echallan-gov911.example: same tracking/analytics ID UA-13194279-1) Tj ET
+BT /F1 7 Tf 40 520 Td (\(w=0.90\); same phishing-kit file hash kit:b80e25a2d84b2d8d \(w=0.60\); same nam) Tj ET
+BT /F1 7 Tf 40 509 Td (domain:vahanfine-pay402.example [0.93] - challanpay-gov138.example -> vahanfine-pay402.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 498 Td (collect.7920@exampleupi \(w=0.95\); same tracking/analytics ID UA-96400690-1 \(w=0.90\); same na) Tj ET
+BT /F1 7 Tf 40 487 Td (phone:+91 90000 19086 [0.9] - phone used by cash-out record R0020, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 476 Td (collect.8303@testbank \(w=0.95\) => link 0.95 [1 hop from seed]) Tj ET
+BT /F1 7 Tf 40 465 Td (phone:+91 90000 64664 [0.9] - phone used by rto-dues-app520.example, which is linked to the seed by: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 454 Td (UA-13194279-1 \(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fae) Tj ET
+BT /F1 7 Tf 40 443 Td (phone:+91 90000 90934 [0.9] - phone used by echallan-gov911.example, which is linked to the seed by: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 432 Td (UA-13194279-1 \(w=0.90\); same phishing-kit file hash kit:b80e25a2d84b2d8d) Tj ET
+BT /F1 7 Tf 40 421 Td (telegram:tg:@challanpay_228 [0.9] - telegram used by echallan-gov911.example, which is linked to the seed by: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 410 Td (UA-13194279-1 \(w=0.90\); same phishing-kit file hash kit:b80e25a2d84b2) Tj ET
+BT /F1 7 Tf 40 399 Td (telegram:tg:@challanpay_462 [0.9] - telegram used by vahanfine-help599.example, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 388 Td (collect.8303@testbank \(w=0.95\); same tracking/analytics ID UA-13194279-) Tj ET
+BT /F1 7 Tf 40 377 Td (tracker:UA-13194279-1 [0.9] - tracker used by challanpay-now557.example, whose record contains the seed domain challanpay-now557.example) Tj ET
+BT /F1 7 Tf 40 366 Td ([0 hops]) Tj ET
+BT /F1 7 Tf 40 355 Td (tracker:UA-96400690-1 [0.9] - tracker used by echallan-help229.example, which is linked to the seed by: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 344 Td (UA-13194279-1 \(w=0.90\); same TLS certificate fingerprint cert:0b8ece5) Tj ET
+BT /F1 7 Tf 40 333 Td (cert:cert:0b8ece5fae0a412eecb7c459 [0.85] - cert used by challanpay-now557.example, whose record contains the seed domain challanpay-) Tj ET
+BT /F1 7 Tf 40 322 Td (now557.example [0 hops]) Tj ET
+BT /F1 7 Tf 40 311 Td (cert:cert:8ec0f0b2ff031dd4f1c9577c [0.85] - cert used by echallan-help229.example, which is linked to the seed by: same) Tj ET
+BT /F1 7 Tf 40 300 Td (tracking/analytics ID UA-13194279-1 \(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fae) Tj ET
+BT /F1 7 Tf 40 289 Td (kit:kit:b80e25a2d84b2d8d [0.6] - kit used by echallan-gov911.example, which is linked to the seed by: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 278 Td (UA-13194279-1 \(w=0.90\); same phishing-kit file hash kit:b80e25a2d84b2d8d \() Tj ET
+BT /F1 7 Tf 40 267 Td (ip:192.0.2.210 [0.5] - ip used by challanpay-gov371.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1) Tj ET
+BT /F1 7 Tf 40 256 Td (\(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fae0) Tj ET
+BT /F1 7 Tf 40 245 Td (ip:192.0.2.85 [0.5] - ip used by challanpay-gov138.example, which is linked to the seed by: same tracking/analytics ID UA-96400690-1) Tj ET
+BT /F1 7 Tf 40 234 Td (\(w=0.90\); same TLS certificate fingerprint cert:8ec0f0b2ff0) Tj ET
+BT /F1 7 Tf 40 223 Td (ip:192.0.2.9 [0.5] - ip used by rto-dues-app520.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1) Tj ET
+BT /F1 7 Tf 40 212 Td (\(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fae0a4) Tj ET
+BT /F1 7 Tf 40 201 Td (ip:198.51.100.113 [0.5] - ip used by vahanfine-pay402.example, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 190 Td (collect.7920@exampleupi \(w=0.95\); same tracking/analytics ID UA-96400690-1 \(w=) Tj ET
+BT /F1 7 Tf 40 179 Td (ip:203.0.113.5 [0.5] - ip used by trafficfine-help469.example, which is linked to the seed by: same tracking/analytics ID UA-13194279-1) Tj ET
+BT /F1 7 Tf 40 168 Td (\(w=0.90\); same TLS certificate fingerprint cert:0b8ece5fa) Tj ET
+BT /F1 8 Tf 40 157 Td () Tj ET
+BT /F2 11 Tf 40 145 Td (TIMELINE) Tj ET
+0.75 w 40 132 m 555 132 l S
+BT /F1 8 Tf 40 126 Td (2026-10-05  New tracking/analytics ID first appears: UA-13194279-1) Tj ET
+BT /F1 8 Tf 40 114 Td (2026-10-05  New TLS certificate fingerprint first appears: cert:0b8ece5fae0a412ee) Tj ET
+BT /F1 8 Tf 40 102 Td (2026-10-05  New UPI collection ID first appears: collect.8303@testbank) Tj ET
+BT /F1 8 Tf 40 90 Td (2026-10-05  Domain challanpay-now557.example appears, server 203.0.113.250, tracker UA-13194279-1, cert) Tj ET
+BT /F1 8 Tf 40 78 Td (cert:0b8ece5fa...) Tj ET
+BT /F1 8 Tf 40 66 Td (2026-10-07  New UPI collection ID first appears: pay.215@testbank) Tj ET
+BT /F1 8 Tf 40 28 Td (Scam Graph Case File - Synthetic World - Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents 10 0 R>>
+endobj
+10 0 obj
+<</Length 4121>>stream
+BT /F1 8 Tf 40 795 Td (2026-10-07  Domain vahanfine-help599.example appears, server 192.0.2.210, tracker UA-13194279-1, cert cert:0b8ece5fa...) Tj ET
+BT /F1 8 Tf 40 783 Td (2026-10-07  Domain rto-dues-app520.example appears, server 192.0.2.9, tracker UA-13194279-1, cert cert:0b8ece5fa...) Tj ET
+BT /F1 8 Tf 40 771 Td (2026-10-07  UPI collect.8303@testbank seen collecting; linked phone +91 90000 19086) Tj ET
+BT /F1 8 Tf 40 759 Td (2026-10-09  Domain rto-dues-pay263.example appears, server 192.0.2.210, tracker GTM-COMMON99, cert cert:0b8ece5fa...) Tj ET
+BT /F1 8 Tf 40 747 Td (2026-10-11  Domain trafficfine-app653.example appears, server 203.0.113.5, tracker UA-13194279-1, cert cert:0b8ece5fa...) Tj ET
+BT /F1 8 Tf 40 735 Td (2026-10-12  UPI pay.215@testbank seen collecting; linked phone +91 90000 64664) Tj ET
+BT /F1 8 Tf 40 723 Td (2026-10-13  Domain rto-dues-now325.example appears, server 192.0.2.250, cert cert:0b8ece5fa...) Tj ET
+BT /F1 8 Tf 40 711 Td (2026-10-13  Domain challanpay-gov371.example appears, server 192.0.2.210, tracker UA-13194279-1, cert cert:0b8ece5fa...) Tj ET
+BT /F1 8 Tf 40 699 Td (2026-10-15  Domain echallan-gov911.example appears, server 203.0.113.250, tracker UA-13194279-1) Tj ET
+BT /F1 8 Tf 40 687 Td (2026-10-17  New UPI collection ID first appears: collect.7920@exampleup) Tj ET
+BT /F1 8 Tf 40 675 Td (2026-10-17  Domain echallan-app627.example appears, server 192.0.2.210, tracker UA-13194279-1, cert cert:0b8ece5fa...) Tj ET
+BT /F1 8 Tf 40 663 Td (2026-10-17  Domain trafficfine-help469.example appears, server 203.0.113.5, tracker UA-13194279-1, cert) Tj ET
+BT /F1 8 Tf 40 651 Td (cert:0b8ece5fa...) Tj ET
+BT /F1 8 Tf 40 639 Td (2026-10-17  UPI collect.7920@exampleupi seen collecting; linked phone +91 90000 90934) Tj ET
+BT /F1 8 Tf 40 627 Td (2026-10-19  New tracking/analytics ID first appears: UA-96400690-1) Tj ET
+BT /F1 8 Tf 40 615 Td (2026-10-19  New TLS certificate fingerprint first appears: cert:8ec0f0b2ff031dd4f) Tj ET
+BT /F1 8 Tf 40 603 Td (2026-10-19  Domain echallan-help229.example appears, server 203.0.113.5, tracker UA-13194279-1, cert cert:0b8ece5fa...) Tj ET
+BT /F1 8 Tf 40 591 Td (2026-10-21  New UPI collection ID first appears: fine.5872@demopay) Tj ET
+BT /F1 8 Tf 40 579 Td (2026-10-21  Domain challanpay-gov138.example appears, server 192.0.2.85, tracker UA-96400690-1, cert cert:8ec0f0b2f...) Tj ET
+BT /F1 8 Tf 40 567 Td (2026-10-21  Domain rto-dues-gov805.example appears, server 198.51.100.113, tracker UA-96400690-1, cert cert:8ec0f0b2f...) Tj ET
+BT /F1 8 Tf 40 555 Td (2026-10-22  UPI fine.5872@demopay seen collecting; linked phone +91 90000 19086) Tj ET
+BT /F1 8 Tf 40 543 Td (2026-10-24  Domain vahanfine-now191.example appears, server 192.0.2.250, cert cert:8ec0f0b2f...) Tj ET
+BT /F1 8 Tf 40 531 Td (2026-10-25  Domain trafficfine-in498.example appears, server 203.0.113.250, tracker UA-96400690-1, cert) Tj ET
+BT /F1 8 Tf 40 519 Td (cert:8ec0f0b2f...) Tj ET
+BT /F1 8 Tf 40 507 Td (2026-10-27  Domain vahanfine-pay402.example appears, server 198.51.100.113, tracker UA-96400690-1) Tj ET
+BT /F1 8 Tf 40 495 Td (2026-10-27  Domain vahanfine-now342.example appears, server 203.0.113.5, tracker UA-96400690-1, cert cert:8ec0f0b2f...) Tj ET
+BT /F1 8 Tf 40 483 Td (2026-10-29  Domain trafficfine-app905.example appears, server 192.0.2.9, tracker UA-96400690-1) Tj ET
+BT /F1 8 Tf 40 471 Td (2026-10-30  Domain rto-dues-now797.example appears, server 198.51.100.250, tracker UA-96400690-1, cert cert:8ec0f0b2f...) Tj ET
+BT /F1 8 Tf 40 459 Td (2026-10-31  Domain rto-dues-app229.example appears, server 198.51.100.250, tracker UA-96400690-1, cert cert:8ec0f0b2f...) Tj ET
+BT /F1 8 Tf 40 447 Td () Tj ET
+BT /F2 11 Tf 40 435 Td (LIMITS) Tj ET
+0.75 w 40 422 m 555 422 l S
+BT /F1 9 Tf 40 416 Td (- Links are probabilistic; confidences are shown per indicator.) Tj ET
+BT /F1 9 Tf 40 403 Td (- Infrastructure only - no individuals are identified or profiled.) Tj ET
+BT /F1 9 Tf 40 390 Td (- Shared-kit and shared-hosting overlaps were deliberately not used as proof.) Tj ET
+BT /F1 8 Tf 40 28 Td (Scam Graph Case File - Synthetic World - Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000054 00000 n 
+0000000117 00000 n 
+0000000180 00000 n 
+0000000248 00000 n 
+0000000369 00000 n 
+0000006565 00000 n 
+0000006686 00000 n 
+0000015085 00000 n 
+0000015207 00000 n 
+trailer
+<</Size 11/Root 1 0 R>>
+startxref
+19377
+%%EOF

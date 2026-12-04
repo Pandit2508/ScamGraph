@@ -1,0 +1,109 @@
+{
+ "found": true,
+ "title": "Case file: small business operation (unclustered)",
+ "seed": "clinic-jaipur316.example",
+ "generated_from": "synthetic world (all data fictional)",
+ "cluster": null,
+ "summary": "No multi-record scam campaign cluster was matched for 'clinic-jaipur316.example' (observed category: 'small business', 1 record(s) between 2025-10-15 and 2026-11-14). Weak overlaps such as shared hosting IPs, wildcard certs, or common analytics snippets were deliberately not followed to avoid pulling in unrelated benign sites.",
+ "top_3_actions": [
+  "Registrars and hosting providers: Suspend 1 still-live domains (last seen within 3 days of 2026-11-14) and review 0 dedicated servers."
+ ],
+ "profile": {
+  "id": "UNCLUSTERED",
+  "theme": "small business",
+  "brands": [],
+  "records": 1,
+  "domains": 1,
+  "active_window": [
+   "2025-10-15",
+   "2026-11-14"
+  ],
+  "avg_domain_life_days": 395.0,
+  "new_domains_per_week": 0.0,
+  "top_fingerprints": [],
+  "upi": [],
+  "phones": [],
+  "telegram": [],
+  "link_confidence_mean": 1.0
+ },
+ "indicators": [
+  {
+   "indicator": "domain:clinic-jaipur316.example",
+   "confidence": 1.0,
+   "evidence": "the seed itself"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2025-10-15",
+   "event": "New tracking/analytics ID first appears: GTM-COMMON99"
+  },
+  {
+   "date": "2025-10-15",
+   "event": "New TLS certificate fingerprint first appears: cert:961ef00e5b716e8b9"
+  },
+  {
+   "date": "2025-10-15",
+   "event": "Domain clinic-jaipur316.example appears, server 198.51.100.250, tracker GTM-COMMON99, cert cert:961ef00e5..."
+  }
+ ],
+ "actions": [
+  {
+   "priority": 2,
+   "who": "Registrars and hosting providers",
+   "what": "Suspend 1 still-live domains (last seen within 3 days of 2026-11-14) and review 0 dedicated servers.",
+   "targets": [
+    "clinic-jaipur316.example"
+   ]
+  }
+ ],
+ "not_followed_weak_clues": [
+  {
+   "kind": "asn",
+   "value": "AS64600",
+   "shared_by_records": 56,
+   "weight": 0.02,
+   "not_followed": "shared by 56 records; following it would pull in up to 55 possibly unrelated records"
+  },
+  {
+   "kind": "registrar",
+   "value": "NameHaven Ltd",
+   "shared_by_records": 54,
+   "weight": 0.02,
+   "not_followed": "shared by 54 records; following it would pull in up to 53 possibly unrelated records"
+  },
+  {
+   "kind": "ns",
+   "value": "ns1.dnsfree.example",
+   "shared_by_records": 50,
+   "weight": 0.05,
+   "not_followed": "shared by 50 records; following it would pull in up to 49 possibly unrelated records"
+  },
+  {
+   "kind": "tracker",
+   "value": "GTM-COMMON99",
+   "shared_by_records": 36,
+   "weight": 0.03,
+   "not_followed": "shared by 36 records; following it would pull in up to 35 possibly unrelated records"
+  },
+  {
+   "kind": "ip",
+   "value": "198.51.100.250",
+   "shared_by_records": 35,
+   "weight": 0.03,
+   "not_followed": "shared by 35 records; following it would pull in up to 34 possibly unrelated records"
+  },
+  {
+   "kind": "cert",
+   "value": "cert:961ef00e5b716e8b903a7424",
+   "shared_by_records": 28,
+   "weight": 0.03,
+   "not_followed": "shared by 28 records; following it would pull in up to 27 possibly unrelated records"
+  }
+ ],
+ "limits": [
+  "Links are probabilistic; confidences are shown per indicator.",
+  "Infrastructure only - no individuals are identified or profiled.",
+  "Shared-kit and shared-hosting overlaps were deliberately not used as proof."
+ ]
+}

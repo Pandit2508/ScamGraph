@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<</Type/Catalog/Pages 2 0 R>>
+endobj
+2 0 obj
+<</Type/Pages/Count 1/Kids[5 0 R]>>
+endobj
+3 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>
+endobj
+4 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold>>
+endobj
+5 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents 6 0 R>>
+endobj
+6 0 obj
+<</Length 2516>>stream
+BT /F2 16 Tf 40 795 Td (Case file: small business operation \(unclustered\)) Tj ET
+0.75 w 40 777 m 555 777 l S
+BT /F1 8 Tf 40 771 Td () Tj ET
+BT /F2 11 Tf 40 759 Td (SUMMARY) Tj ET
+0.75 w 40 746 m 555 746 l S
+BT /F1 10 Tf 40 740 Td (No multi-record scam campaign cluster was matched for 'clinic-jaipur316.example' \(observed) Tj ET
+BT /F1 10 Tf 40 726 Td (category: 'small business', 1 record\(s\) between 2025-10-15 and 2026-11-14\). Weak overlaps such) Tj ET
+BT /F1 10 Tf 40 712 Td (as shared hosting IPs, wildcard certs, or common analytics snippets were deliberately not) Tj ET
+BT /F1 10 Tf 40 698 Td (followed to avoid pulling in unrelated benign sites.) Tj ET
+BT /F1 8 Tf 40 684 Td () Tj ET
+BT /F2 11 Tf 40 672 Td (THREE ACTIONS TO TAKE FIRST) Tj ET
+0.75 w 40 659 m 555 659 l S
+BT /F1 10 Tf 40 653 Td (1. Registrars and hosting providers: Suspend 1 still-live domains \(last seen within 3 days of) Tj ET
+BT /F1 10 Tf 40 639 Td (2026-11-14\) and review 0 dedicated servers.) Tj ET
+BT /F1 8 Tf 40 625 Td () Tj ET
+BT /F2 11 Tf 40 613 Td (WHO SHOULD ACT ON WHAT) Tj ET
+0.75 w 40 600 m 555 600 l S
+BT /F2 10 Tf 40 594 Td ([2] Registrars and hosting providers) Tj ET
+BT /F1 9 Tf 40 580 Td (Suspend 1 still-live domains \(last seen within 3 days of 2026-11-14\) and review 0 dedicated servers.) Tj ET
+BT /F1 8 Tf 40 567 Td (Targets: clinic-jaipur316.example) Tj ET
+BT /F1 8 Tf 40 555 Td () Tj ET
+BT /F2 11 Tf 40 543 Td (INDICATORS WITH EVIDENCE \(confidence\)) Tj ET
+0.75 w 40 530 m 555 530 l S
+BT /F1 7 Tf 40 524 Td (domain:clinic-jaipur316.example [1.0] - the seed itself) Tj ET
+BT /F1 8 Tf 40 513 Td () Tj ET
+BT /F2 11 Tf 40 501 Td (TIMELINE) Tj ET
+0.75 w 40 488 m 555 488 l S
+BT /F1 8 Tf 40 482 Td (2025-10-15  New tracking/analytics ID first appears: GTM-COMMON99) Tj ET
+BT /F1 8 Tf 40 470 Td (2025-10-15  New TLS certificate fingerprint first appears: cert:961ef00e5b716e8b9) Tj ET
+BT /F1 8 Tf 40 458 Td (2025-10-15  Domain clinic-jaipur316.example appears, server 198.51.100.250, tracker GTM-COMMON99, cert cert:961ef00e5...) Tj ET
+BT /F1 8 Tf 40 446 Td () Tj ET
+BT /F2 11 Tf 40 434 Td (LIMITS) Tj ET
+0.75 w 40 421 m 555 421 l S
+BT /F1 9 Tf 40 415 Td (- Links are probabilistic; confidences are shown per indicator.) Tj ET
+BT /F1 9 Tf 40 402 Td (- Infrastructure only - no individuals are identified or profiled.) Tj ET
+BT /F1 9 Tf 40 389 Td (- Shared-kit and shared-hosting overlaps were deliberately not used as proof.) Tj ET
+BT /F1 8 Tf 40 28 Td (Scam Graph Case File - Synthetic World - Page 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000054 00000 n 
+0000000105 00000 n 
+0000000168 00000 n 
+0000000236 00000 n 
+0000000357 00000 n 
+trailer
+<</Size 7/Root 1 0 R>>
+startxref
+2921
+%%EOF

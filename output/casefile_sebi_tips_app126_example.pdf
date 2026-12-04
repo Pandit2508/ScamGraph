@@ -1,0 +1,219 @@
+%PDF-1.4
+1 0 obj
+<</Type/Catalog/Pages 2 0 R>>
+endobj
+2 0 obj
+<</Type/Pages/Count 3/Kids[5 0 R 7 0 R 9 0 R]>>
+endobj
+3 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>
+endobj
+4 0 obj
+<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold>>
+endobj
+5 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents 6 0 R>>
+endobj
+6 0 obj
+<</Length 6157>>stream
+BT /F2 16 Tf 40 795 Td (Case file: stock-tips group operation \(CL-06\)) Tj ET
+0.75 w 40 777 m 555 777 l S
+BT /F1 8 Tf 40 771 Td () Tj ET
+BT /F2 11 Tf 40 759 Td (SUMMARY) Tj ET
+0.75 w 40 746 m 555 746 l S
+BT /F1 10 Tf 40 740 Td (This looks like one operation running a 'stock-tips group' scam that imitates Meridian) Tj ET
+BT /F1 10 Tf 40 726 Td (Securities Ltd. Between 2026-10-21 and 2026-11-22 it used 20 look-alike web addresses, each) Tj ET
+BT /F1 10 Tf 40 712 Td (alive for only ~4.4 days \(about 4.4 new ones a week\), but it kept re-using the same tracking) Tj ET
+BT /F1 10 Tf 40 698 Td (code \(UA-63223127-1, UA-98066103-1\), certificate and phishing kit. Victims were told to pay 4) Tj ET
+BT /F1 10 Tf 40 684 Td (UPI IDs, contact 3 phone numbers and 2 Telegram channels. Mean link confidence 0.95. These are) Tj ET
+BT /F1 10 Tf 40 670 Td (links between infrastructure, not findings about any person; each row below shows its evidence.) Tj ET
+BT /F1 10 Tf 40 656 Td (Treat as 'likely same operation' pending verification.) Tj ET
+BT /F1 8 Tf 40 642 Td () Tj ET
+BT /F2 11 Tf 40 630 Td (THREE ACTIONS TO TAKE FIRST) Tj ET
+0.75 w 40 617 m 555 617 l S
+BT /F1 10 Tf 40 611 Td (1. Banks / UPI PSPs \(via NPCI nodal contacts\): Review and, under lawful process, restrict 4 UPI) Tj ET
+BT /F1 10 Tf 40 597 Td (collection IDs; trace settlement accounts.) Tj ET
+BT /F1 10 Tf 40 583 Td (2. Registrars and hosting providers: Suspend 2 still-live domains \(last seen within 3 days of) Tj ET
+BT /F1 10 Tf 40 569 Td (2026-11-22\) and review 6 dedicated servers.) Tj ET
+BT /F1 10 Tf 40 555 Td (3. Telecom operators / DoT: Verify and act on 3 numbers used on the scam pages and cash-out.) Tj ET
+BT /F1 8 Tf 40 541 Td () Tj ET
+BT /F2 11 Tf 40 529 Td (WHO SHOULD ACT ON WHAT) Tj ET
+0.75 w 40 516 m 555 516 l S
+BT /F2 10 Tf 40 510 Td ([1] Banks / UPI PSPs \(via NPCI nodal contacts\)) Tj ET
+BT /F1 9 Tf 40 496 Td (Review and, under lawful process, restrict 4 UPI collection IDs; trace settlement accounts.) Tj ET
+BT /F1 8 Tf 40 483 Td (Targets: help.4489@demopay, help.6204@exampleupi, pay.100@exampleupi, pay.6043@testbank) Tj ET
+BT /F2 10 Tf 40 471 Td ([2] Registrars and hosting providers) Tj ET
+BT /F1 9 Tf 40 457 Td (Suspend 2 still-live domains \(last seen within 3 days of 2026-11-22\) and review 6 dedicated servers.) Tj ET
+BT /F1 8 Tf 40 444 Td (Targets: ipo-allot-help66.example, sebi-tips-help833.example, 192.0.2.167, 192.0.2.201, 192.0.2.3, 198.51.100.26,) Tj ET
+BT /F1 8 Tf 40 432 Td (198.51.100.55, 203.0.113.81) Tj ET
+BT /F2 10 Tf 40 420 Td ([3] Telecom operators / DoT) Tj ET
+BT /F1 9 Tf 40 406 Td (Verify and act on 3 numbers used on the scam pages and cash-out.) Tj ET
+BT /F1 8 Tf 40 393 Td (Targets: +91 90000 38939, +91 90000 68725, +91 90000 89433) Tj ET
+BT /F2 10 Tf 40 381 Td ([4] Messaging platform trust & safety) Tj ET
+BT /F1 9 Tf 40 367 Td (Report channels used to recruit/pay victims.) Tj ET
+BT /F1 8 Tf 40 354 Td (Targets: tg:@ipo_allot_277, tg:@meridianinvest_987) Tj ET
+BT /F2 10 Tf 40 342 Td ([5] Certificate authority + CERT-In/I4C coordination) Tj ET
+BT /F1 9 Tf 40 328 Td (Share fingerprints \(cert, kit hash, tracker IDs\) so new domains can be caught on arrival.) Tj ET
+BT /F1 8 Tf 40 315 Td (Targets: cert:066f0819cdd60f20010d9454, cert:8b920ef0728d9fc855e3e238, kit:e5b78691f25b7369, UA-63223127-1,) Tj ET
+BT /F1 8 Tf 40 303 Td (UA-98066103-1) Tj ET
+BT /F1 8 Tf 40 291 Td () Tj ET
+BT /F2 11 Tf 40 279 Td (INDICATORS WITH EVIDENCE \(confidence\)) Tj ET
+0.75 w 40 266 m 555 266 l S
+BT /F1 7 Tf 40 260 Td (domain:sebi-tips-app126.example [1.0] - the seed itself) Tj ET
+BT /F1 7 Tf 40 249 Td (domain:ipo-allot-in176.example [0.98] - sebi-tips-app126.example -> ipo-allot-in176.example: same UPI collection ID help.4489@demopay) Tj ET
+BT /F1 7 Tf 40 238 Td (\(w=0.95\); same phone number +91 90000 68725 \(w=0.90\); same TLS certificate f) Tj ET
+BT /F1 7 Tf 40 227 Td (domain:ipo-allot-in543.example [0.98] - sebi-tips-app126.example -> ipo-allot-in543.example: same UPI collection ID help.4489@demopay) Tj ET
+BT /F1 7 Tf 40 216 Td (\(w=0.95\); same Telegram channel tg:@meridianinvest_987 \(w=0.90\); same TLS ce) Tj ET
+BT /F1 7 Tf 40 205 Td (domain:meridian-vip-app666.example [0.98] - sebi-tips-app126.example -> meridian-vip-app666.example: same Telegram channel) Tj ET
+BT /F1 7 Tf 40 194 Td (tg:@meridianinvest_987 \(w=0.90\); same phone number +91 90000 68725 \(w=0.90\); same TLS certi) Tj ET
+BT /F1 7 Tf 40 183 Td (domain:meridian-vip-pay739.example [0.98] - sebi-tips-app126.example -> meridian-vip-pay739.example: same Telegram channel) Tj ET
+BT /F1 7 Tf 40 172 Td (tg:@meridianinvest_987 \(w=0.90\); same phone number +91 90000 68725 \(w=0.90\); same phishing-) Tj ET
+BT /F1 7 Tf 40 161 Td (domain:meridianinvest-now140.example [0.98] - sebi-tips-app126.example -> meridianinvest-now140.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 150 Td (help.4489@demopay \(w=0.95\); same Telegram channel tg:@meridianinvest_987 \(w=0.90\); same) Tj ET
+BT /F1 7 Tf 40 139 Td (domain:sebi-tips-app151.example [0.98] - sebi-tips-app126.example -> sebi-tips-app151.example: same UPI collection ID help.4489@demopay) Tj ET
+BT /F1 7 Tf 40 128 Td (\(w=0.95\); same TLS certificate fingerprint cert:8b920ef0728d9fc855e3e238 \(w) Tj ET
+BT /F1 7 Tf 40 117 Td (domain:ipo-allot-help66.example [0.96] - meridianinvest-now140.example -> ipo-allot-help66.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 106 Td (pay.6043@testbank \(w=0.95\); same tracking/analytics ID UA-98066103-1 \(w=0.90\); same TLS) Tj ET
+BT /F1 7 Tf 40 95 Td (domain:ipo-allot-in269.example [0.96] - ipo-allot-in543.example -> ipo-allot-in269.example: same tracking/analytics ID UA-63223127-1) Tj ET
+BT /F1 7 Tf 40 84 Td (\(w=0.90\); same phone number +91 90000 38939 \(w=0.90\); same TLS certificate fi) Tj ET
+BT /F1 7 Tf 40 73 Td (domain:ipo-allot-in375.example [0.96] - meridianinvest-now140.example -> ipo-allot-in375.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 62 Td (pay.100@exampleupi \(w=0.95\); same TLS certificate fingerprint cert:066f0819cdd60f20010d94) Tj ET
+BT /F1 8 Tf 40 28 Td (Scam Graph Case File - Synthetic World - Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents 8 0 R>>
+endobj
+8 0 obj
+<</Length 8370>>stream
+BT /F1 7 Tf 40 795 Td (domain:ipo-allot-in851.example [0.96] - meridianinvest-now140.example -> ipo-allot-in851.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 784 Td (pay.6043@testbank \(w=0.95\); same tracking/analytics ID UA-98066103-1 \(w=0.90\); same names) Tj ET
+BT /F1 7 Tf 40 773 Td (domain:meridian-secu-gov658.example [0.96] - meridianinvest-now140.example -> meridian-secu-gov658.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 762 Td (pay.100@exampleupi \(w=0.95\); same tracking/analytics ID UA-98066103-1 \(w=0.90\); same) Tj ET
+BT /F1 7 Tf 40 751 Td (domain:meridian-secu-gov732.example [0.96] - meridianinvest-now140.example -> meridian-secu-gov732.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 740 Td (pay.100@exampleupi \(w=0.95\); same tracking/analytics ID UA-98066103-1 \(w=0.90\); same) Tj ET
+BT /F1 7 Tf 40 729 Td (domain:meridian-vip-in379.example [0.96] - ipo-allot-in543.example -> meridian-vip-in379.example: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 718 Td (UA-63223127-1 \(w=0.90\); same TLS certificate fingerprint cert:8b920ef0728d9fc855e3e238 \() Tj ET
+BT /F1 7 Tf 40 707 Td (domain:meridianinvest-app87.example [0.96] - sebi-tips-app126.example -> meridianinvest-app87.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 696 Td (help.4489@demopay \(w=0.95\); same phishing-kit file hash kit:e5b78691f25b7369 \(w=0.60\); sa) Tj ET
+BT /F1 7 Tf 40 685 Td (domain:meridianinvest-pay401.example [0.96] - meridianinvest-now140.example -> meridianinvest-pay401.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 674 Td (help.6204@exampleupi \(w=0.95\); same server IP 192.0.2.201 \(w=0.50\); same nameserver) Tj ET
+BT /F1 7 Tf 40 663 Td (domain:sebi-tips-help833.example [0.96] - meridianinvest-now140.example -> sebi-tips-help833.example: same tracking/analytics ID) Tj ET
+BT /F1 7 Tf 40 652 Td (UA-98066103-1 \(w=0.90\); same phone number +91 90000 89433 \(w=0.90\); same TLS certif) Tj ET
+BT /F1 7 Tf 40 641 Td (domain:sebi-tips-now596.example [0.96] - ipo-allot-in543.example -> sebi-tips-now596.example: same tracking/analytics ID UA-63223127-1) Tj ET
+BT /F1 7 Tf 40 630 Td (\(w=0.90\); same TLS certificate fingerprint cert:8b920ef0728d9fc855e3e238 \(w=) Tj ET
+BT /F1 7 Tf 40 619 Td (domain:sebi-tips-now735.example [0.96] - meridianinvest-now140.example -> sebi-tips-now735.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 608 Td (pay.100@exampleupi \(w=0.95\); same tracking/analytics ID UA-98066103-1 \(w=0.90\); same nam) Tj ET
+BT /F1 7 Tf 40 597 Td (domain:sebi-tips-pay142.example [0.96] - meridianinvest-now140.example -> sebi-tips-pay142.example: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 586 Td (pay.6043@testbank \(w=0.95\); same tracking/analytics ID UA-98066103-1 \(w=0.90\); same name) Tj ET
+BT /F1 7 Tf 40 575 Td (upi:help.4489@demopay [0.95] - upi used by sebi-tips-app126.example, whose record contains the seed domain sebi-tips-app126.example [0) Tj ET
+BT /F1 7 Tf 40 564 Td (hops]) Tj ET
+BT /F1 7 Tf 40 553 Td (upi:help.6204@exampleupi [0.95] - upi used by meridianinvest-now140.example, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 542 Td (help.4489@demopay \(w=0.95\); same Telegram channel tg:@meridianinvest_987) Tj ET
+BT /F1 7 Tf 40 531 Td (upi:pay.100@exampleupi [0.95] - upi used by meridian-secu-gov732.example, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 520 Td (pay.100@exampleupi \(w=0.95\); same tracking/analytics ID UA-98066103-1 \(w=) Tj ET
+BT /F1 7 Tf 40 509 Td (upi:pay.6043@testbank [0.95] - upi used by meridianinvest-now140.example, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 498 Td (help.4489@demopay \(w=0.95\); same Telegram channel tg:@meridianinvest_987) Tj ET
+BT /F1 7 Tf 40 487 Td (phone:+91 90000 38939 [0.9] - phone used by sebi-tips-app151.example, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 476 Td (help.4489@demopay \(w=0.95\); same TLS certificate fingerprint cert:8b920ef07) Tj ET
+BT /F1 7 Tf 40 465 Td (phone:+91 90000 68725 [0.9] - phone used by sebi-tips-app126.example, whose record contains the seed domain sebi-tips-app126.example [0) Tj ET
+BT /F1 7 Tf 40 454 Td (hops]) Tj ET
+BT /F1 7 Tf 40 443 Td (phone:+91 90000 89433 [0.9] - phone used by meridianinvest-now140.example, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 432 Td (help.4489@demopay \(w=0.95\); same Telegram channel tg:@meridianinvest_9) Tj ET
+BT /F1 7 Tf 40 421 Td (telegram:tg:@ipo_allot_277 [0.9] - telegram used by meridianinvest-app87.example, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 410 Td (help.4489@demopay \(w=0.95\); same phishing-kit file hash kit:e5b78691) Tj ET
+BT /F1 7 Tf 40 399 Td (telegram:tg:@meridianinvest_987 [0.9] - telegram used by sebi-tips-app126.example, whose record contains the seed domain sebi-tips-) Tj ET
+BT /F1 7 Tf 40 388 Td (app126.example [0 hops]) Tj ET
+BT /F1 7 Tf 40 377 Td (tracker:UA-63223127-1 [0.9] - tracker used by sebi-tips-app151.example, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 366 Td (help.4489@demopay \(w=0.95\); same TLS certificate fingerprint cert:8b920ef) Tj ET
+BT /F1 7 Tf 40 355 Td (tracker:UA-98066103-1 [0.9] - tracker used by meridian-secu-gov732.example, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 344 Td (pay.100@exampleupi \(w=0.95\); same tracking/analytics ID UA-98066103-1) Tj ET
+BT /F1 7 Tf 40 333 Td (cert:cert:066f0819cdd60f20010d9454 [0.85] - cert used by meridianinvest-now140.example, which is linked to the seed by: same UPI) Tj ET
+BT /F1 7 Tf 40 322 Td (collection ID help.4489@demopay \(w=0.95\); same Telegram channel tg:@meridianinvest_98) Tj ET
+BT /F1 7 Tf 40 311 Td (cert:cert:8b920ef0728d9fc855e3e238 [0.85] - cert used by sebi-tips-app126.example, whose record contains the seed domain sebi-tips-) Tj ET
+BT /F1 7 Tf 40 300 Td (app126.example [0 hops]) Tj ET
+BT /F1 7 Tf 40 289 Td (kit:kit:e5b78691f25b7369 [0.6] - kit used by sebi-tips-app126.example, whose record contains the seed domain sebi-tips-app126.example [0) Tj ET
+BT /F1 7 Tf 40 278 Td (hops]) Tj ET
+BT /F1 7 Tf 40 267 Td (ip:192.0.2.167 [0.5] - ip used by meridianinvest-app87.example, which is linked to the seed by: same UPI collection ID help.4489@demopay) Tj ET
+BT /F1 7 Tf 40 256 Td (\(w=0.95\); same phishing-kit file hash kit:e5b78691f25b73) Tj ET
+BT /F1 7 Tf 40 245 Td (ip:192.0.2.201 [0.5] - ip used by meridianinvest-now140.example, which is linked to the seed by: same UPI collection ID help.4489@demopay) Tj ET
+BT /F1 7 Tf 40 234 Td (\(w=0.95\); same Telegram channel tg:@meridianinvest_987) Tj ET
+BT /F1 7 Tf 40 223 Td (ip:192.0.2.3 [0.5] - ip used by ipo-allot-in176.example, which is linked to the seed by: same UPI collection ID help.4489@demopay) Tj ET
+BT /F1 7 Tf 40 212 Td (\(w=0.95\); same phone number +91 90000 68725 \(w=0.90\); same TL) Tj ET
+BT /F1 7 Tf 40 201 Td (ip:198.51.100.26 [0.5] - ip used by sebi-tips-app126.example, whose record contains the seed domain sebi-tips-app126.example [0 hops]) Tj ET
+BT /F1 7 Tf 40 190 Td (ip:198.51.100.55 [0.5] - ip used by meridian-secu-gov732.example, which is linked to the seed by: same UPI collection ID) Tj ET
+BT /F1 7 Tf 40 179 Td (pay.100@exampleupi \(w=0.95\); same tracking/analytics ID UA-98066103-1 \(w=0) Tj ET
+BT /F1 7 Tf 40 168 Td (ip:203.0.113.81 [0.5] - ip used by ipo-allot-in269.example, which is linked to the seed by: same tracking/analytics ID UA-63223127-1) Tj ET
+BT /F1 7 Tf 40 157 Td (\(w=0.90\); same phone number +91 90000 38939 \(w=0.90\); same TL) Tj ET
+BT /F1 8 Tf 40 146 Td () Tj ET
+BT /F2 11 Tf 40 134 Td (TIMELINE) Tj ET
+0.75 w 40 121 m 555 121 l S
+BT /F1 8 Tf 40 115 Td (2026-10-21  New TLS certificate fingerprint first appears: cert:8b920ef0728d9fc85) Tj ET
+BT /F1 8 Tf 40 103 Td (2026-10-21  New UPI collection ID first appears: help.4489@demopay) Tj ET
+BT /F1 8 Tf 40 91 Td (2026-10-21  Domain sebi-tips-app126.example appears, server 198.51.100.26, cert cert:8b920ef07...) Tj ET
+BT /F1 8 Tf 40 79 Td (2026-10-22  New tracking/analytics ID first appears: UA-63223127-1) Tj ET
+BT /F1 8 Tf 40 67 Td (2026-10-22  New UPI collection ID first appears: help.6204@exampleupi) Tj ET
+BT /F1 8 Tf 40 28 Td (Scam Graph Case File - Synthetic World - Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents 10 0 R>>
+endobj
+10 0 obj
+<</Length 4033>>stream
+BT /F1 8 Tf 40 795 Td (2026-10-22  Domain ipo-allot-in176.example appears, server 192.0.2.3, tracker UA-63223127-1, cert cert:8b920ef07...) Tj ET
+BT /F1 8 Tf 40 783 Td (2026-10-22  UPI help.6204@exampleupi seen collecting; linked phone +91 90000 38939) Tj ET
+BT /F1 8 Tf 40 771 Td (2026-10-23  Domain meridian-vip-in379.example appears, server 192.0.2.250, tracker UA-63223127-1, cert cert:8b920ef07...) Tj ET
+BT /F1 8 Tf 40 759 Td (2026-10-25  Domain sebi-tips-now596.example appears, server 192.0.2.3, tracker UA-63223127-1, cert cert:8b920ef07...) Tj ET
+BT /F1 8 Tf 40 747 Td (2026-10-25  Domain sebi-tips-app151.example appears, server 198.51.100.26, tracker UA-63223127-1, cert cert:8b920ef07...) Tj ET
+BT /F1 8 Tf 40 735 Td (2026-10-27  Domain meridianinvest-pay401.example appears, server 192.0.2.201) Tj ET
+BT /F1 8 Tf 40 723 Td (2026-10-27  UPI help.4489@demopay seen collecting; linked phone +91 90000 89433) Tj ET
+BT /F1 8 Tf 40 711 Td (2026-10-28  Domain ipo-allot-in543.example appears, server 192.0.2.201, tracker UA-63223127-1, cert cert:8b920ef07...) Tj ET
+BT /F1 8 Tf 40 699 Td (2026-10-30  Domain meridianinvest-app87.example appears, server 192.0.2.167) Tj ET
+BT /F1 8 Tf 40 687 Td (2026-10-31  Domain ipo-allot-in269.example appears, server 203.0.113.81, tracker UA-63223127-1, cert cert:8b920ef07...) Tj ET
+BT /F1 8 Tf 40 675 Td (2026-11-01  New UPI collection ID first appears: pay.6043@testbank) Tj ET
+BT /F1 8 Tf 40 663 Td (2026-11-01  UPI pay.6043@testbank seen collecting; linked phone +91 90000 68725) Tj ET
+BT /F1 8 Tf 40 651 Td (2026-11-02  Domain meridian-vip-app666.example appears, server 192.0.2.3, tracker UA-63223127-1, cert cert:8b920ef07...) Tj ET
+BT /F1 8 Tf 40 639 Td (2026-11-03  New tracking/analytics ID first appears: UA-98066103-1) Tj ET
+BT /F1 8 Tf 40 627 Td (2026-11-03  New TLS certificate fingerprint first appears: cert:066f0819cdd60f200) Tj ET
+BT /F1 8 Tf 40 615 Td (2026-11-03  New UPI collection ID first appears: pay.100@exampleupi) Tj ET
+BT /F1 8 Tf 40 603 Td (2026-11-03  Domain meridianinvest-now140.example appears, server 192.0.2.201, tracker UA-63223127-1, cert) Tj ET
+BT /F1 8 Tf 40 591 Td (cert:8b920ef07...) Tj ET
+BT /F1 8 Tf 40 579 Td (2026-11-04  Domain meridian-vip-pay739.example appears, server 192.0.2.3, tracker UA-98066103-1, cert cert:066f0819c...) Tj ET
+BT /F1 8 Tf 40 567 Td (2026-11-05  Domain sebi-tips-now735.example appears, server 198.51.100.250, tracker UA-98066103-1) Tj ET
+BT /F1 8 Tf 40 555 Td (2026-11-06  UPI pay.100@exampleupi seen collecting; linked phone +91 90000 38939) Tj ET
+BT /F1 8 Tf 40 543 Td (2026-11-08  Domain ipo-allot-in375.example appears, server 203.0.113.81, cert cert:066f0819c...) Tj ET
+BT /F1 8 Tf 40 531 Td (2026-11-08  Domain meridian-secu-gov732.example appears, server 198.51.100.55, tracker UA-98066103-1) Tj ET
+BT /F1 8 Tf 40 519 Td (2026-11-10  Domain ipo-allot-in851.example appears, server 198.51.100.55, tracker UA-98066103-1) Tj ET
+BT /F1 8 Tf 40 507 Td (2026-11-12  Domain sebi-tips-pay142.example appears, server 198.51.100.26, tracker UA-98066103-1) Tj ET
+BT /F1 8 Tf 40 495 Td (2026-11-13  Domain sebi-tips-help833.example appears, server 192.0.2.3, tracker UA-98066103-1, cert cert:066f0819c...) Tj ET
+BT /F1 8 Tf 40 483 Td (2026-11-14  Domain meridian-secu-gov658.example appears, server 192.0.2.250, tracker UA-98066103-1, cert) Tj ET
+BT /F1 8 Tf 40 471 Td (cert:066f0819c...) Tj ET
+BT /F1 8 Tf 40 459 Td (2026-11-16  Domain ipo-allot-help66.example appears, server 192.0.2.167, tracker UA-98066103-1, cert cert:066f0819c...) Tj ET
+BT /F1 8 Tf 40 447 Td () Tj ET
+BT /F2 11 Tf 40 435 Td (LIMITS) Tj ET
+0.75 w 40 422 m 555 422 l S
+BT /F1 9 Tf 40 416 Td (- Links are probabilistic; confidences are shown per indicator.) Tj ET
+BT /F1 9 Tf 40 403 Td (- Infrastructure only - no individuals are identified or profiled.) Tj ET
+BT /F1 9 Tf 40 390 Td (- Shared-kit and shared-hosting overlaps were deliberately not used as proof.) Tj ET
+BT /F1 8 Tf 40 28 Td (Scam Graph Case File - Synthetic World - Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000054 00000 n 
+0000000117 00000 n 
+0000000180 00000 n 
+0000000248 00000 n 
+0000000369 00000 n 
+0000006574 00000 n 
+0000006695 00000 n 
+0000015113 00000 n 
+0000015235 00000 n 
+trailer
+<</Size 11/Root 1 0 R>>
+startxref
+19317
+%%EOF
