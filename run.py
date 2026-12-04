@@ -13,9 +13,11 @@ def show_pivot(seed):
     for w in p.get("weak_clues_not_followed", [])[:3]: print(f"  weak, NOT followed: {w['kind']} {w['value']} -> {w['not_followed']}")
     return p
 
-def serve(port=8000):
+def serve(port=8000, host=None):
     from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
     from urllib.parse import urlparse, parse_qs
+    if host is None:
+        host = os.environ.get("HOST", "0.0.0.0" if os.environ.get("PORT") else "127.0.0.1")
     static_index = os.path.join(ROOT, "static", "index.html")
     msgs = json.load(open(f"{ROOT}/world/messages.json"))
     cl_cache = G.clusters_out()
@@ -45,6 +47,8 @@ def serve(port=8000):
             try:
                 if u.path == "/" or u.path == "/index.html":
                     s._send(200, open(static_index, "rb").read(), "text/html; charset=utf-8")
+                elif u.path == "/health":
+                    s._json(200, {"ok": True, "records": len(G.ents), "clusters": len(cl_cache["clusters"])})
                 elif u.path == "/api/overview":
                     ov = G.overview(); ov["messages"] = msgs; ov["businesses_count"] = len(K.biz)
                     s._json(200, ov)
@@ -92,8 +96,8 @@ def serve(port=8000):
             except Exception as exc:
                 s._json(500, {"error": str(exc)})
 
-    print(f"Scam Graph UI running at http://127.0.0.1:{port}")
-    ThreadingHTTPServer(("127.0.0.1", port), H).serve_forever()
+    print(f"Scam Graph UI running at http://{host}:{port}")
+    ThreadingHTTPServer((host, port), H).serve_forever()
 
 a = sys.argv[1:]
 if a[:1] == ["pivot"]: print(json.dumps(clean(G.pivot(a[1])), indent=1))
